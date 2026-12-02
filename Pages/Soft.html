@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyecto 04 | Auditoría de Seguridad de Datos y Software de Aplicación</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../Css/Soft.css" />
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR (MENÚ DE 3 RAYAS SE INYECTA DESDE JS) -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="../index.html" class="brand">
+        <div class="brand-mark">AS</div>
+        <div class="brand-text">
+          <span class="brand-title">CONSULTORÍA &amp; GOBERNANZA TI</span>
+          <span class="brand-sub">Portal de Proyectos Empresariales</span>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <!-- ENCABEZADO EJECUTIVO -->
+  <section class="p4-hero">
+    <div class="container">
+      <div class="p4-hero-top">
+        <a href="../index.html" class="p4-btn-back">&larr; Volver al Lobby</a>
+        <span class="p4-badge">PROYECTO 04 &bull; DATOS Y SOFTWARE DE APLICACIÓN</span>
+      </div>
+
+      <h1>Auditoría de Seguridad de Datos y Software de Aplicación</h1>
+      <p class="p4-lead">
+        Fundamentos teóricos, Tríada CID, señales de alerta (Red Flags), gestión de respaldos y continuidad, casos prácticos académicos y de bases de datos, auditoría simulada de biblioteca virtual y conclusiones estratégicas.
+      </p>
+
+      <nav class="p4-quick-nav" aria-label="Navegación rápida del Proyecto 04">
+        <a href="#bloque-1" class="p4-nav-pill">1. Fundamentos Teóricos</a>
+        <a href="#bloque-2" class="p4-nav-pill">2. Evaluaciones Prácticas y Casos</a>
+        <a href="#bloque-3" class="p4-nav-pill">3. Auditoría Simulada (Biblioteca)</a>
+        <a href="#bloque-4" class="p4-nav-pill">4. Debate y Conclusiones</a>
+      </nav>
+    </div>
+  </section>
+
+  <main class="p4-main">
+    <div class="container">
+
+      <!-- =======================================================
+           1. FUNDAMENTOS TEÓRICOS
+           ======================================================= -->
+      <section id="bloque-1" class="p4-section">
+        <div class="p4-section-header">
+          <span class="p4-step">BLOQUE 01</span>
+          <h2>1. Fundamentos Teóricos</h2>
+        </div>
+
+        <!-- DEFINICIONES CLAVE -->
+        <div class="p4-card">
+          <h3>Definiciones Clave</h3>
+          <div class="p4-grid-2">
+            <div class="p4-box">
+              <strong>Auditoría de la Seguridad de los Datos</strong>
+              <p>
+                Proceso sistemático, independiente y documentado que evalúa la protección, almacenamiento, transmisión, procesamiento y disposición de los datos institucionales. Verifica la eficacia de controles técnicos, físicos y administrativos (cifrado, permisos, políticas de retención y respaldos) para prevenir fugas, pérdidas o accesos no autorizados.
+              </p>
+            </div>
+            <div class="p4-box">
+              <strong>Auditoría del Software de Aplicación</strong>
+              <p>
+                Revisión integral de los programas informáticos que interactúan con los usuarios y procesos de negocio (ERP, banca en línea, portales académicos). Examina la lógica de negocio, validación de entradas, gestión de sesiones, permisos por rol y trazabilidad de transacciones.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TRÍADA CID -->
+        <div class="p4-card">
+          <h3>Tríada CID (Pilares de Seguridad)</h3>
+          <div class="p4-grid-3">
+            <div class="p4-box p4-accent-top">
+              <strong>1. Confidencialidad</strong>
+              <p>
+                Garantiza que la información solo sea accesible para usuarios o procesos autorizados mediante autenticación, control de acceso basado en roles (RBAC) y cifrado.
+              </p>
+            </div>
+            <div class="p4-box p4-accent-top">
+              <strong>2. Integridad</strong>
+              <p>
+                Asegura que los datos se mantengan exactos, completos y sin alteraciones no autorizadas mediante validaciones, sumas de comprobación (checksums / firmas digitales) y controles de concurrencia.
+              </p>
+            </div>
+            <div class="p4-box p4-accent-top">
+              <strong>3. Disponibilidad</strong>
+              <p>
+                Garantiza que los sistemas y datos estén operativos y accesibles cuando se requieran a través de redundancia, alta disponibilidad, balanceo de carga y planes de recuperación.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SEÑALES DE ALERTA (RED FLAGS) -->
+        <div class="p4-card">
+          <h3>Señales de Alerta (Red Flags)</h3>
+          <div class="p4-grid-2">
+            <div class="p4-box">
+              <strong>Seguridad de los Datos (5 Indicadores)</strong>
+              <ol class="p4-ol">
+                <li>Consultas masivas o intentos de acceso inusuales a bases de datos fuera del horario laboral.</li>
+                <li>Modificación o eliminación inesperada de registros críticos sin una transacción legítima asociada.</li>
+                <li>Transferencias voluminosas de datos hacia IP, dispositivos o cuentas externas no reconocidas.</li>
+                <li>Desactivación o alteración no autorizada de cifrados, permisos o políticas de retención.</li>
+                <li>Discrepancias recurrentes en datos reportados entre distintas áreas o sistemas.</li>
+              </ol>
+            </div>
+
+            <div class="p4-box">
+              <strong>Software de Aplicación (5 Indicadores)</strong>
+              <ol class="p4-ol">
+                <li>Errores frecuentes, caídas repentinas o tiempos de respuesta anormalmente lentos en módulos clave.</li>
+                <li>Exposición de mensajes de error detallados (como trazas de pila o consultas SQL) directamente al usuario final.</li>
+                <li>Posibilidad de omitir validaciones obligatorias (formularios vacíos o manipulación de parámetros en la URL).</li>
+                <li>Sesiones de usuario que no expiran tras periodos prolongados de inactividad o reutilización de tokens.</li>
+                <li>Implementación de cambios en producción sin tickets aprobados ni pruebas previas.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- GESTIÓN DE RESPALDOS, CONTINUIDAD Y AUDITORÍA -->
+        <div class="p4-card">
+          <h3>Gestión de Respaldos, Continuidad y Auditoría</h3>
+          <div class="p4-box p4-mb">
+            <strong>Importancia del Backup</strong>
+            <p>
+              Es la última línea de defensa frente a fallos de hardware, errores humanos, corrupción de datos, desastres o ransomware, permitiendo restaurar la información a un punto confiable.
+            </p>
+            <div class="p4-grid-3 p4-mt">
+              <div class="p4-mini-card">
+                <strong>Respaldo (Backup)</strong>
+                <p>Copia preventiva de datos y configuraciones guardada en un medio seguro.</p>
+              </div>
+              <div class="p4-mini-card">
+                <strong>Recuperación (Recovery)</strong>
+                <p>Proceso de restauración de datos y sistemas desde el respaldo hacia un estado funcional.</p>
+              </div>
+              <div class="p4-mini-card">
+                <strong>Continuidad Operativa (Business Continuity)</strong>
+                <p>Enfoque integral para reanudar y mantener las funciones críticas del negocio durante y después de un incidente mayor.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="p4-grid-3">
+            <div class="p4-box">
+              <strong>Registros de Auditoría (Logs)</strong>
+              <p>
+                Archivos cronológicos automáticos que registran inicios de sesión, accesos y transacciones para detectar anomalías e investigar incidentes (no repudio).
+              </p>
+            </div>
+            <div class="p4-box">
+              <strong>Validación de Datos</strong>
+              <p>
+                Impide la entrada de valores incorrectos o maliciosos en cliente y servidor, mitigando riesgos como inyección SQL, XSS o desbordamientos.
+              </p>
+            </div>
+            <div class="p4-box">
+              <strong>Pruebas de Cumplimiento</strong>
+              <p>
+                Evalúan si los controles internos existen y funcionan de manera efectiva antes de definir el alcance de las pruebas sustantivas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           2. EVALUACIONES PRÁCTICAS Y CASOS
+           ======================================================= -->
+      <section id="bloque-2" class="p4-section">
+        <div class="p4-section-header">
+          <span class="p4-step">BLOQUE 02</span>
+          <h2>2. Evaluaciones Prácticas y Casos</h2>
+        </div>
+
+        <!-- CASO 1: SISTEMA ACADÉMICO UNIVERSITARIO -->
+        <div class="p4-card">
+          <h3>Caso 1: Sistema Académico Universitario</h3>
+          <div class="p4-grid-3">
+            <div class="p4-box">
+              <strong>5 Controles de Seguridad</strong>
+              <ol class="p4-ol">
+                <li>Autenticación institucional con bloqueo por intentos fallidos.</li>
+                <li>Control de acceso basado en roles (estudiante, docente, registro, admin).</li>
+                <li>Cifrado de comunicaciones en tránsito (HTTPS/TLS).</li>
+                <li>Logs de auditoría en cambios de notas y matrículas.</li>
+                <li>Validación de reglas académicas y campos obligatorios en servidor.</li>
+              </ol>
+            </div>
+
+            <div class="p4-box">
+              <strong>5 Riesgos Potenciales</strong>
+              <ol class="p4-ol">
+                <li>Alteración no autorizada de calificaciones por abuso de privilegios.</li>
+                <li>Exposición de datos personales por fallos de autorización entre cuentas.</li>
+                <li>Inyección SQL en formularios web no saneados.</li>
+                <li>Caída del sistema en matrículas por falta de escalabilidad.</li>
+                <li>Robo de credenciales mediante phishing o contraseñas débiles.</li>
+              </ol>
+            </div>
+
+            <div class="p4-box">
+              <strong>3 Recomendaciones</strong>
+              <ol class="p4-ol">
+                <li>Implementar Autenticación Multifactor (MFA) para personal administrativo y docente.</li>
+                <li>Exigir flujo de doble aprobación / firma electrónica en rectificaciones de notas fuera de plazo.</li>
+                <li>Realizar pruebas de vulnerabilidad y revisión de accesos dos veces al año.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- CASO 2: ANÁLISIS DE BASE DE DATOS INSTITUCIONAL -->
+        <div class="p4-card">
+          <h3>Caso 2: Análisis de Base de Datos Institucional</h3>
+          <div class="p4-grid-2">
+            <div class="p4-box">
+              <strong>Riesgos Detectados</strong>
+              <p>
+                Registros duplicados e incompletos que afectan la calidad de datos; cuentas de usuario huérfanas sin responsable asignado; y falta de respaldos recientes verificados.
+              </p>
+            </div>
+            <div class="p4-box">
+              <strong>Hallazgos Clave</strong>
+              <p>
+                Duplicidad de expedientes estudiantiles, campos obligatorios vacíos, cuentas activas sin propietario formal y deficiencia en la gestión automatizada de copias de seguridad.
+              </p>
+            </div>
+            <div class="p4-box">
+              <strong>Controles Recomendados</strong>
+              <p>
+                Depuración con clave única maestro, reglas estrictas de deduplicación, gobernanza de identidades (deshabilitar cuentas inactivas), copias de seguridad automáticas diarias/incrementales con pruebas de restauración y monitoreo de auditoría.
+              </p>
+            </div>
+            <div class="p4-box">
+              <strong>Impacto Organizacional</strong>
+              <p>
+                La falta de corrección provoca que decisiones directivas y presupuestarias (matrícula real, becas, retención) se basen en datos distorsionados, además de exponer a la institución a la parálisis administrativa ante un fallo grave.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           3. GUÍA DE AUDITORÍA SIMULADA (PLATAFORMA DE BIBLIOTECA VIRTUAL)
+           ======================================================= -->
+      <section id="bloque-3" class="p4-section">
+        <div class="p4-section-header">
+          <span class="p4-step">BLOQUE 03</span>
+          <h2>3. Guía de Auditoría Simulada (Plataforma de Biblioteca Virtual)</h2>
+        </div>
+
+        <div class="p4-card">
+          <h3>Alcance y Programa de Auditoría</h3>
+
+          <div class="p4-box p4-mb">
+            <strong>1. Identificación de Riesgos</strong>
+            <p>
+              Descargas masivas no autorizadas (scraping), acceso indebido a documentos restringidos, carga de archivos infectados e indisponibilidad en periodos de exámen.
+            </p>
+          </div>
+
+          <div class="p4-box p4-mb">
+            <strong>2. Fases del Proceso</strong>
+            <ul class="p4-list">
+              <li><strong>Planificación:</strong> Definición de roles y alcance del grupo.</li>
+              <li><strong>Levantamiento de Información:</strong> Revisión de políticas, permisos y configuraciones.</li>
+              <li><strong>Pruebas Técnicas:</strong> Intentos de acceso directo a URL restringidas, pruebas de carga de archivos y verificación de logs.</li>
+              <li><strong>Evaluación y Cierre:</strong> Clasificación de hallazgos y formulación del informe.</li>
+            </ul>
+          </div>
+
+          <div class="p4-box">
+            <strong>3. Estructura del Informe Final</strong>
+            <ul class="p4-list">
+              <li><strong>Resumen Ejecutivo:</strong> Evaluación general del nivel de control.</li>
+              <li><strong>Hallazgos:</strong> Detalle estructurado por Condición, Criterio, Riesgo y Evidencia.</li>
+              <li><strong>Plan de Acción:</strong> Recomendaciones clasificadas por prioridad (alta, media, baja) y asignación de responsables y plazos.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+           4. DEBATE ESTRATÉGICO Y CONCLUSIONES
+           ======================================================= -->
+      <section id="bloque-4" class="p4-section">
+        <div class="p4-section-header">
+          <span class="p4-step">BLOQUE 04</span>
+          <h2>4. Debate Estratégico y Conclusiones</h2>
+        </div>
+
+        <div class="p4-card">
+          <h3>La Información como Activo Estratégico</h3>
+          <div class="p4-grid-3">
+            <div class="p4-box">
+              <strong>Motor Operativo</strong>
+              <p>La toma de decisiones y la operación en tiempo real dependen de datos precisos y disponibles.</p>
+            </div>
+            <div class="p4-box">
+              <strong>Gestión de Amenazas</strong>
+              <p>El trabajo remoto, la nube y las integraciones por API aumentan la superficie de ataque frente a ransomware, phishing y fugas de información.</p>
+            </div>
+            <div class="p4-box">
+              <strong>Visión de Negocio</strong>
+              <p>La seguridad no debe ser una reacción operativa puntual, sino una prioridad integrada desde el diseño del sistema (security by design) para prevenir impactos legales, financieros y reputacionales.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="p4-conclusion">
+          <h3>Conclusión General</h3>
+          <p>
+            La auditoría de seguridad de datos y software es fundamental para verificar que los sistemas operen de forma confiable, alineados con la gobernanza institucional. Auditar transforma la seguridad informática de un gasto operativo en un pilar estratégico que asegura la continuidad operativa, el cumplimiento normativo y la confianza de los usuarios.
+          </p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Portal Corporativo de Auditoría y Seguridad Informática &bull; Proyecto 04: Seguridad de Datos y Software de Aplicación</p>
+    </div>
+  </footer>
+
+  <script src="../Js/menu-proyectos.js"></script>
+  <script src="../Js/Soft.js"></script>
+</body>
+</html>

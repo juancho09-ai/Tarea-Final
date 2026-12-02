@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auditoría de la Seguridad de los Datos y del Software de Aplicación</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../Css/Final.css" />
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR (MENÚ DE 3 RAYAS SE INYECTA DESDE JS) -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="../index.html" class="brand">
+        <div class="brand-mark">ISAE</div>
+        <div class="brand-text">
+          <span class="brand-title">AUDITORIA DE SISTEMAS</span>
+          <span class="brand-sub">Proyecto Final</span>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <!-- ENCABEZADO ACADÉMICO Y NAVEGACIÓN POR FASES -->
+  <section class="p5-hero">
+    <div class="container">
+      <div class="p5-hero-top">
+        <a href="../index.html" class="p5-btn-back">&larr; Lobby Principal</a>
+        <span class="p5-badge">AUDITORÍA DE SISTEMAS I &bull; TRABAJO FINAL</span>
+      </div>
+
+      <h1>Auditoría de la Seguridad de los Datos y del Software de Aplicación</h1>
+      <p class="p5-meta-line">
+        <strong>Universidad ISAE &mdash; Sede La Chorrera</strong> &bull; Licenciatura en Informática con Énfasis en Sistema de Información &bull; Profesora: Delmira Aguilar &bull; Estudiante: Juan Donado (8-1031-1611) &bull; Fecha de entrega: 2/12/2026
+      </p>
+
+      <div class="p5-phase-tabs" role="tablist" aria-label="Fases del informe">
+        <button type="button" class="p5-phase-btn active" data-phase="all">Todas las Fases</button>
+        <button type="button" class="p5-phase-btn" data-phase="fase1">Fase 1: Base y Tríada CIA</button>
+        <button type="button" class="p5-phase-btn" data-phase="fase2">Fase 2: Amenazas y Cuentas</button>
+        <button type="button" class="p5-phase-btn" data-phase="fase3">Fase 3: Datos, App y OWASP</button>
+        <button type="button" class="p5-phase-btn" data-phase="fase4">Fase 4: Ley 81, Incidentes y Caso</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="p5-main">
+    <div class="container">
+
+      <!-- =======================================================
+           FASE 1: INTRODUCCIÓN, CONCEPTO, CIBERSEGURIDAD Y CIA
+           ======================================================= -->
+      <div class="p5-phase-block" data-phase="fase1">
+
+        <!-- INTRODUCCIÓN [IMAGEN 1] -->
+        <article class="p5-card">
+          <div class="p5-card-title">
+            <span class="p5-tag">INTRO</span>
+            <h2>Introducción</h2>
+          </div>
+
+          <div class="p5-media-right">
+            <div>
+              <p>
+                En la actualidad, la tecnología se ha convertido en una herramienta fundamental para el funcionamiento de las empresas, instituciones educativas, organizaciones gubernamentales y actividades personales. Gran parte de la información que utilizamos diariamente se encuentra almacenada en dispositivos electrónicos, servidores, plataformas digitales, aplicaciones y bases de datos. Esta transformación ha facilitado el acceso, procesamiento y almacenamiento de la información; sin embargo, también ha generado nuevos riesgos relacionados con la seguridad informática, el robo de datos, los accesos no autorizados y los ataques cibernéticos.
+              </p>
+              <p>
+                La auditoría de la seguridad de los datos y del software de aplicación representa un proceso esencial para garantizar que los sistemas informáticos funcionen correctamente y que la información almacenada se encuentre protegida frente a posibles amenazas. Su finalidad no consiste únicamente en identificar errores técnicos, sino también en evaluar los mecanismos de seguridad utilizados para proteger las cuentas de los usuarios, controlar los permisos de acceso, prevenir la pérdida de información y evitar que personas malintencionadas puedan aprovechar vulnerabilidades en los programas informáticos.
+              </p>
+            </div>
+
+            <figure class="p5-img-slot">
+              <img src="../Img/Tf1.webp" alt="Seguridad de datos y aplicaciones en entornos digitales" />
+              <figcaption>Entorno Digital</figcaption>
+            </figure>
+          </div>
+
+          <p>
+            Uno de los aspectos más importantes de esta auditoría es la ciberseguridad, debido al crecimiento de amenazas como el phishing, el ransomware, los programas maliciosos, la suplantación de identidad y el robo de credenciales. Estos ataques pueden afectar tanto a usuarios particulares como a grandes organizaciones, ocasionando pérdidas económicas, filtraciones de información confidencial y daños a la reputación de las instituciones.
+          </p>
+          <p>
+            Por esta razón, es necesario implementar medidas preventivas, controles tecnológicos y políticas de seguridad que permitan mantener protegidos los recursos informáticos. También resulta indispensable fomentar una cultura de responsabilidad digital, donde cada usuario comprenda la importancia de utilizar contraseñas seguras, activar la autenticación multifactor, mantener actualizados sus dispositivos y evitar compartir información sensible en plataformas no confiables.
+          </p>
+          <p>
+            La presente investigación tiene como propósito analizar detalladamente la auditoría de la seguridad de los datos y del software de aplicación, abordando sus conceptos fundamentales, principales amenazas, mecanismos de protección, controles de seguridad, métodos de auditoría y buenas prácticas para mantener la información protegida dentro de un entorno digital.
+          </p>
+        </article>
+
+        <!-- 1. ¿QUÉ ES? Y 2. IMPORTANCIA DE LA CIBERSEGURIDAD -->
+        <div class="p5-two-col">
+          <article class="p5-card">
+            <div class="p5-card-title">
+              <span class="p5-tag">01</span>
+              <h2>¿Qué es la auditoría de la seguridad de los datos y del software de aplicación?</h2>
+            </div>
+            <p>
+              La auditoría de la seguridad de los datos y del software de aplicación es un procedimiento de evaluación que permite examinar los sistemas informáticos, las bases de datos, los programas y los mecanismos utilizados para proteger la información de una organización.
+            </p>
+            <p>
+              Su objetivo principal es comprobar que los datos se encuentren protegidos contra accesos no autorizados, modificaciones indebidas, pérdidas, robos o destrucciones. De igual manera, busca determinar si las aplicaciones utilizadas por una empresa cuentan con medidas de seguridad adecuadas para prevenir vulnerabilidades y garantizar un funcionamiento confiable.
+            </p>
+            <p>
+              Este tipo de auditoría analiza tanto los aspectos técnicos como los administrativos relacionados con la seguridad informática. Por ejemplo, puede evaluar si los trabajadores utilizan contraseñas seguras, si los sistemas cuentan con mecanismos de autenticación, si existen copias de seguridad y si los programas reciben actualizaciones periódicas.
+            </p>
+            <p>
+              Además, permite identificar debilidades que podrían ser aprovechadas por ciberdelincuentes para acceder a información privada o comprometer el funcionamiento de los sistemas. En términos generales, esta auditoría busca garantizar que la información sea confidencial, íntegra y esté disponible cuando sea necesaria.
+            </p>
+          </article>
+
+          <article class="p5-card">
+            <div class="p5-card-title">
+              <span class="p5-tag">02</span>
+              <h2>Importancia de la ciberseguridad en la protección de la información</h2>
+            </div>
+            <p>
+              La ciberseguridad es uno de los componentes más importantes de la seguridad informática moderna. Consiste en el conjunto de tecnologías, procedimientos, políticas y prácticas utilizadas para proteger dispositivos, redes, aplicaciones y datos frente a ataques digitales.
+            </p>
+            <p>
+              Su importancia ha aumentado debido a que actualmente gran parte de las actividades personales y empresariales dependen de Internet y de plataformas digitales. Desde realizar transferencias bancarias hasta almacenar documentos personales en la nube, prácticamente todas estas actividades requieren mecanismos que garanticen la protección de la información.
+            </p>
+            <p>
+              Una falla de seguridad puede permitir que un atacante obtenga contraseñas, acceda a cuentas bancarias, robe información personal, modifique registros o incluso bloquee completamente los sistemas de una organización.
+            </p>
+            <ul class="p5-list">
+              <li><strong>Protección de información confidencial:</strong> evita que personas no autorizadas puedan consultar documentos privados, datos financieros o información personal.</li>
+              <li><strong>Prevención de ataques informáticos:</strong> permite identificar y reducir las posibilidades de sufrir ataques cibernéticos.</li>
+              <li><strong>Protección de cuentas y usuarios:</strong> ayuda a evitar el robo de identidades y el acceso indebido a plataformas digitales.</li>
+              <li><strong>Continuidad de las operaciones:</strong> permite que las empresas mantengan sus actividades incluso cuando enfrentan incidentes de seguridad.</li>
+              <li><strong>Protección de la reputación:</strong> evita que una organización pierda la confianza de sus clientes debido a filtraciones de información.</li>
+              <li><strong>Cumplimiento de obligaciones legales:</strong> facilita el cumplimiento de las normas relacionadas con la protección y tratamiento de datos personales.</li>
+            </ul>
+            <p class="p5-callout">
+              El Instituto Nacional de Estándares y Tecnología de Estados Unidos (NIST) establece, mediante su Marco de Ciberseguridad 2.0, un modelo de gestión basado en seis funciones: gobernar, identificar, proteger, detectar, responder y recuperar. Estas funciones permiten administrar los riesgos de seguridad de manera continua.
+            </p>
+          </article>
+        </div>
+
+        <!-- 3. PRINCIPIOS FUNDAMENTALES (TRÍADA CIA) [IMAGEN 2] -->
+        <article class="p5-card">
+          <div class="p5-card-title">
+            <span class="p5-tag">03</span>
+            <h2>Principios fundamentales de la seguridad de los datos</h2>
+          </div>
+
+          <div class="p5-media-left">
+            <figure class="p5-img-slot">
+              <img src="../Img/Tf2.jpg" alt="Tríada CIA: Confidencialidad, Integridad y Disponibilidad" />
+              <figcaption>  Tríada CIA</figcaption>
+            </figure>
+            <div>
+              <p>
+                Para proteger correctamente la información es necesario comprender tres principios fundamentales conocidos como la tríada CIA, por sus siglas en inglés: Confidentiality, Integrity y Availability. Estos tres principios son fundamentales para evaluar la seguridad de cualquier sistema informático.
+              </p>
+            </div>
+          </div>
+
+          <div class="p5-three-col">
+            <div class="p5-box">
+              <h3>3.1 Confidencialidad</h3>
+              <p>
+                La confidencialidad consiste en garantizar que la información solamente pueda ser consultada por personas autorizadas. Por ejemplo, en una institución educativa, los expedientes académicos de los estudiantes no deberían estar disponibles para cualquier persona que utilice el sistema. Solamente los empleados autorizados deben tener acceso a esa información.
+              </p>
+              <ul class="p5-list">
+                <li>Utilizar contraseñas seguras.</li>
+                <li>Implementar autenticación multifactor.</li>
+                <li>Cifrar los archivos y las bases de datos.</li>
+                <li>Establecer permisos de acceso.</li>
+                <li>Evitar compartir información privada con terceros no autorizados.</li>
+              </ul>
+            </div>
+
+            <div class="p5-box">
+              <h3>3.2 Integridad</h3>
+              <p>
+                La integridad garantiza que los datos se mantengan completos, correctos y sin modificaciones no autorizadas. Por ejemplo, si una empresa almacena información sobre sus clientes, ningún usuario debería poder modificar direcciones, números de identificación o registros financieros sin contar con los permisos correspondientes.
+              </p>
+              <ul class="p5-list">
+                <li>Controles de modificación de información.</li>
+                <li>Registros de actividad.</li>
+                <li>Firmas digitales.</li>
+                <li>Funciones hash para verificar archivos.</li>
+                <li>Restricciones de edición.</li>
+                <li>Validaciones automáticas en las aplicaciones.</li>
+              </ul>
+            </div>
+
+            <div class="p5-box">
+              <h3>3.3 Disponibilidad</h3>
+              <p>
+                La disponibilidad consiste en garantizar que los usuarios autorizados puedan acceder a la información y los servicios cuando los necesiten. Una empresa puede tener información correctamente cifrada y protegida, pero si sus servidores dejan de funcionar y nadie puede acceder a sus sistemas, existe un problema de disponibilidad.
+              </p>
+              <ul class="p5-list">
+                <li>Realizar copias de seguridad.</li>
+                <li>Mantener servidores y equipos en buen estado.</li>
+                <li>Implementar sistemas de recuperación.</li>
+                <li>Utilizar fuentes de alimentación de respaldo.</li>
+                <li>Contar con protección contra ataques de denegación de servicio.</li>
+                <li>Establecer planes de continuidad operativa.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- =======================================================
+           FASE 2: AMENAZAS Y PROTECCIÓN DE CUENTAS
+           ======================================================= -->
+      <div class="p5-phase-block" data-phase="fase2">
+
+        <!-- 4. PRINCIPALES AMENAZAS Y RIESGOS [IMAGEN 3] -->
+        <article class="p5-card">
+          <div class="p5-card-title">
+            <span class="p5-tag">04</span>
+            <h2>Principales amenazas y riesgos de ciberseguridad</h2>
+          </div>
+
+          <div class="p5-media-right">
+            <div>
+              <p>
+                Existen diferentes amenazas que pueden comprometer la seguridad de los datos y las aplicaciones. Algunas se producen por errores humanos, mientras que otras son consecuencia de ataques intencionales realizados por personas o grupos especializados en actividades informáticas maliciosas.
+              </p>
+            </div>
+            <figure class="p5-img-slot">
+              <img src="../Img/Tf3.jpg" alt="Amenazas de ciberseguridad y vectores de ataque" />
+              <figcaption>Amenazas Digitales</figcaption>
+            </figure>
+          </div>
+
+          <div class="p5-two-col">
+            <div class="p5-box">
+              <h3>4.1 Phishing</h3>
+              <p>
+                El phishing es una técnica utilizada por los ciberdelincuentes para engañar a las personas y conseguir información confidencial, como contraseñas, números de tarjetas bancarias o datos personales. Generalmente, se realiza mediante correos electrónicos, mensajes de texto, llamadas telefónicas o páginas web falsas que imitan a organizaciones legítimas.
+              </p>
+              <p>
+                Por ejemplo, una persona puede recibir un correo electrónico que aparentemente proviene de su banco y que le solicita ingresar a un enlace para verificar su cuenta. Sin embargo, el enlace puede dirigirla a una página falsa diseñada para robar sus credenciales.
+              </p>
+              <strong>Medidas de prevención:</strong>
+              <ul class="p5-list">
+                <li>No abrir enlaces sospechosos.</li>
+                <li>Verificar la dirección del remitente.</li>
+                <li>Evitar proporcionar contraseñas por correo electrónico.</li>
+                <li>Comprobar que las páginas utilicen dominios legítimos.</li>
+                <li>Activar mecanismos de autenticación adicionales.</li>
+              </ul>
+            </div>
+
+            <div class="p5-box">
+              <h3>4.2 Malware</h3>
+              <p>
+                El malware es un término utilizado para describir programas informáticos diseñados para realizar actividades perjudiciales sin el consentimiento del usuario. Puede introducirse en una computadora mediante archivos descargados, programas falsos, dispositivos externos infectados o páginas web comprometidas.
+              </p>
+              <strong>Principales tipos de malware:</strong>
+              <ul class="p5-list">
+                <li><strong>Virus:</strong> programas que infectan archivos y pueden propagarse cuando estos se ejecutan.</li>
+                <li><strong>Troyanos:</strong> programas que aparentan ser legítimos, pero realizan actividades maliciosas.</li>
+                <li><strong>Spyware:</strong> software diseñado para recopilar información del usuario sin autorización.</li>
+                <li><strong>Keyloggers:</strong> programas que registran las pulsaciones del teclado para obtener contraseñas y otros datos.</li>
+                <li><strong>Ransomware:</strong> software que bloquea o cifra archivos y exige un pago para intentar recuperarlos.</li>
+              </ul>
+            </div>
+
+            <div class="p5-box">
+              <h3>4.3 Ransomware</h3>
+              <p>
+                El ransomware representa una amenaza especialmente peligrosa para las empresas y organizaciones, debido a que puede impedir el acceso a documentos, bases de datos y sistemas completos. Cuando un dispositivo es infectado, los archivos pueden quedar cifrados y aparecer mensajes exigiendo dinero a cambio de una supuesta recuperación.
+              </p>
+              <p>
+                Para reducir este riesgo es importante mantener copias de seguridad independientes, actualizar los sistemas operativos, restringir los permisos de los usuarios y evitar ejecutar archivos de procedencia desconocida.
+              </p>
+            </div>
+
+            <div class="p5-box">
+              <h3>4.4 Ingeniería social</h3>
+              <p>
+                La ingeniería social consiste en manipular psicológicamente a las personas para conseguir información o acceso a determinados sistemas. No siempre requiere conocimientos técnicos avanzados, ya que aprovecha la confianza, el desconocimiento, el miedo o la urgencia de los usuarios.
+              </p>
+              <p>
+                Un ejemplo sería una persona que se hace pasar por un técnico de informática y solicita la contraseña de un trabajador con la excusa de solucionar un problema. La mejor protección consiste en capacitar a los empleados, establecer procedimientos de verificación y evitar compartir credenciales.
+              </p>
+            </div>
+
+            <div class="p5-box">
+              <h3>4.5 Ataques de fuerza bruta</h3>
+              <p>
+                Son intentos de acceder a una cuenta mediante la prueba repetida de diferentes combinaciones de contraseñas hasta encontrar la correcta. Estos ataques pueden aprovechar contraseñas débiles o fáciles de adivinar.
+              </p>
+              <p>
+                Para prevenirlos se recomienda utilizar contraseñas largas, activar la autenticación multifactor, establecer límites de intentos de inicio de sesión y utilizar mecanismos de detección de accesos sospechosos.
+              </p>
+            </div>
+
+            <div class="p5-box">
+              <h3>4.6 Robo de identidad digital</h3>
+              <p>
+                Ocurre cuando una persona obtiene y utiliza información de otra sin su autorización para hacerse pasar por ella. Puede incluir el robo de correos electrónicos, perfiles de redes sociales, cuentas bancarias o documentos personales. Este tipo de amenaza puede ocasionar daños económicos, problemas legales y pérdida de privacidad.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. PROTECCIÓN DE CUENTAS Y CONTRASEÑAS -->
+        <article class="p5-card">
+          <div class="p5-card-title">
+            <span class="p5-tag">05</span>
+            <h2>Protección de cuentas y contraseñas</h2>
+          </div>
+          <p>
+            Uno de los aspectos más importantes de la ciberseguridad es la protección de las cuentas personales y corporativas. Las cuentas digitales representan una puerta de entrada a información privada, documentos, servicios financieros y diferentes plataformas. Si un atacante consigue una contraseña, puede intentar acceder a otros servicios que utilicen las mismas credenciales. Por este motivo, es necesario aplicar buenas prácticas de seguridad.
+          </p>
+
+          <div class="p5-two-col">
+            <div class="p5-box">
+              <h3>5.1 Creación de contraseñas seguras</h3>
+              <p>
+                Una contraseña segura debe ser difícil de adivinar y no debe estar relacionada con información personal fácilmente identificable. Una contraseña como Juan123456 es insegura porque utiliza información predecible. En cambio, una frase de contraseña larga y única ofrece una mayor resistencia frente a intentos de adivinación.
+              </p>
+              <ul class="p5-list">
+                <li>Utilizar contraseñas de al menos 16 caracteres cuando el servicio lo permita.</li>
+                <li>Combinar palabras, números y otros caracteres cuando sea apropiado.</li>
+                <li>Evitar utilizar nombres, fechas de nacimiento o números de identificación.</li>
+                <li>No utilizar la misma contraseña en diferentes plataformas.</li>
+                <li>Cambiar inmediatamente las credenciales cuando exista sospecha de filtración.</li>
+                <li>Evitar compartir las contraseñas con otras personas.</li>
+              </ul>
+            </div>
+
+            <div class="p5-box">
+              <h3>5.2 Autenticación multifactor (MFA)</h3>
+              <p>
+                La autenticación multifactor es un mecanismo que añade una capa adicional de protección al inicio de sesión. En lugar de depender únicamente de una contraseña, solicita otro elemento que permita comprobar la identidad del usuario.
+              </p>
+              <ul class="p5-list">
+                <li><strong>Algo que el usuario conoce:</strong> una contraseña o PIN.</li>
+                <li><strong>Algo que el usuario posee:</strong> un teléfono, una llave de seguridad o un dispositivo autorizado.</li>
+                <li><strong>Algo que el usuario es:</strong> una característica biométrica, como la huella digital o el reconocimiento facial.</li>
+              </ul>
+              <p>
+                Por ejemplo, cuando una persona inicia sesión en su correo electrónico, puede ser necesario introducir su contraseña y posteriormente confirmar el acceso desde una aplicación de autenticación. Esto dificulta que un atacante pueda acceder a una cuenta incluso cuando conoce la contraseña. Siempre que sea posible, es recomendable utilizar aplicaciones de autenticación o llaves de seguridad, especialmente para cuentas importantes.
+              </p>
+            </div>
+
+            <div class="p5-box">
+              <h3>5.3 Administradores de contraseñas</h3>
+              <p>
+                Los administradores de contraseñas son herramientas que permiten almacenar, organizar y generar credenciales seguras. Su principal ventaja es que evitan que los usuarios tengan que recordar múltiples contraseñas diferentes. Estas herramientas pueden generar claves largas y aleatorias para cada servicio, reduciendo el riesgo de reutilización de credenciales. Es importante proteger el administrador mediante una contraseña maestra segura y activar las opciones adicionales de autenticación disponibles.
+              </p>
+            </div>
+
+            <div class="p5-box">
+              <h3>5.4 Protección del correo electrónico</h3>
+              <p>
+                El correo electrónico es uno de los servicios más importantes que debe protegerse, porque frecuentemente funciona como mecanismo para recuperar contraseñas de otras cuentas. Si una persona pierde el control de su correo electrónico principal, un atacante podría intentar utilizarlo para restablecer el acceso a redes sociales, plataformas bancarias y otros servicios.
+              </p>
+              <ul class="p5-list">
+                <li>Activar la autenticación multifactor.</li>
+                <li>Revisar periódicamente los dispositivos conectados.</li>
+                <li>Eliminar sesiones desconocidas.</li>
+                <li>Verificar las opciones de recuperación.</li>
+                <li>No abrir archivos adjuntos sospechosos.</li>
+                <li>Mantener actualizada la información de recuperación.</li>
+              </ul>
+              <p class="p5-callout">
+                La Agencia de Ciberseguridad y Seguridad de Infraestructura de Estados Unidos (CISA) recomienda utilizar contraseñas largas y únicas, administradores de contraseñas, autenticación multifactor y aprender a reconocer los intentos de phishing.
+              </p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- =======================================================
+           FASE 3: MÉTODOS DE DATOS, SOFTWARE, OWASP, CONTROLES Y TÉCNICAS
+           ======================================================= -->
+      <div class="p5-phase-block" data-phase="fase3">
+
+        <!-- 6. MÉTODOS PARA MANTENER LOS DATOS SEGUROS [IMAGEN 4] -->
+        <article class="p5-card">
+          <div class="p5-card-title">
+            <span class="p5-tag">06</span>
+            <h2>Métodos para mantener los datos seguros</h2>
+          </div>
+
+          <div class="p5-media-left">
+            <figure class="p5-img-slot">
+              <img src="../Img/Tf4.jpg" alt="Cifrado, respaldos 3-2-1 y control de acceso a datos" />
+              <figcaption>Protección de Datos</figcaption>
+            </figure>
+            <div>
+              <p>
+                La protección de la información requiere implementar diferentes mecanismos que permitan reducir los riesgos durante todo el ciclo de vida de los datos.
+              </p>
+            </div>
+          </div>
+
+          <div class="p5-two-col">
+            <div class="p5-box">
+              <h3>6.1 Cifrado de información</h3>
+              <p>
+                El cifrado es un procedimiento mediante el cual los datos se transforman en un formato que no puede comprenderse directamente sin disponer de la clave correspondiente. Su objetivo es evitar que personas no autorizadas puedan leer información confidencial.
+              </p>
+              <ul class="p5-list">
+                <li><strong>Cifrado en reposo:</strong> protege los datos almacenados en discos duros, servidores, dispositivos móviles y bases de datos.</li>
+                <li><strong>Cifrado en tránsito:</strong> protege la información mientras se transmite entre dispositivos, servidores o aplicaciones.</li>
+              </ul>
+              <p>
+                Por ejemplo, cuando un usuario ingresa sus datos personales en una página web protegida mediante HTTPS, la conexión utiliza mecanismos criptográficos para proteger la comunicación.
+              </p>
+            </div>
+
+            <div class="p5-box">
+              <h3>6.2 Copias de seguridad (Backups)</h3>
+              <p>
+                Las copias de seguridad son duplicados de información importante que permiten recuperarla cuando ocurre una pérdida accidental, una falla técnica o un ataque informático. Son fundamentales para garantizar la continuidad de las actividades de una organización.
+              </p>
+              <strong>Tipos de copias de seguridad:</strong>
+              <ul class="p5-list">
+                <li><strong>Completa:</strong> copia todos los archivos seleccionados.</li>
+                <li><strong>Incremental:</strong> guarda los cambios realizados desde la última copia de seguridad.</li>
+                <li><strong>Diferencial:</strong> almacena los cambios realizados desde la última copia completa.</li>
+              </ul>
+              <strong>Regla 3-2-1:</strong>
+              <ul class="p5-list">
+                <li>Mantener tres copias de la información.</li>
+                <li>Almacenar las copias en dos tipos de medios diferentes.</li>
+                <li>Mantener al menos una copia fuera de las instalaciones principales.</li>
+              </ul>
+              <p>
+                También es importante realizar pruebas de restauración, ya que tener una copia de seguridad no garantiza que pueda recuperarse correctamente.
+              </p>
+            </div>
+
+            <div class="p5-box">
+              <h3>6.3 Control de acceso a la información</h3>
+              <p>
+                El control de acceso permite determinar quién puede consultar, modificar, eliminar o administrar determinados datos. No todos los trabajadores necesitan tener acceso a toda la información de una organización. Por ejemplo, un empleado del departamento de ventas puede necesitar consultar los datos de los clientes, pero no necesariamente acceder a la información de nómina o a los registros financieros internos.
+              </p>
+              <ul class="p5-list">
+                <li>Usuarios individuales.</li>
+                <li>Roles y permisos.</li>
+                <li>Restricciones de acceso.</li>
+                <li>Autenticación.</li>
+                <li>Registro de actividades.</li>
+                <li>Desactivación de cuentas de empleados que abandonan la organización.</li>
+              </ul>
+            </div>
+
+            <div class="p5-box">
+              <h3>6.4 Actualizaciones de seguridad y 6.5 Antivirus</h3>
+              <p>
+                <strong>Actualizaciones de seguridad:</strong> Mantener los sistemas actualizados es una de las medidas más importantes para proteger los datos. Los fabricantes de software publican actualizaciones para corregir errores, mejorar el rendimiento y solucionar vulnerabilidades que podrían ser aprovechadas por atacantes.
+              </p>
+              <ul class="p5-list">
+                <li>Sistemas operativos, navegadores web y aplicaciones de oficina.</li>
+                <li>Programas antivirus, sistemas de gestión de bases de datos y aplicaciones empresariales.</li>
+                <li>Firmware de dispositivos y equipos de red.</li>
+              </ul>
+              <p>
+                <strong>Antivirus y herramientas de protección:</strong> Permiten detectar, bloquear y eliminar diferentes amenazas mediante análisis de archivos, detección de comportamientos sospechosos, protección en tiempo real e identificación de programas maliciosos. Sin embargo, deben complementarse con actualizaciones, controles de acceso, copias de seguridad y buenas prácticas de los usuarios.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. AUDITORÍA DE SOFTWARE DE APLICACIÓN Y 8. OWASP [IMAGEN 5] -->
+        <article class="p5-card">
+          <div class="p5-card-title">
+            <span class="p5-tag">07–08</span>
+            <h2>Auditoría del Software de Aplicación y Vulnerabilidades OWASP</h2>
+          </div>
+
+          <div class="p5-media-right">
+            <div>
+              <h3>7. Auditoría de la seguridad del software de aplicación</h3>
+              <p>
+                El software de aplicación comprende los programas utilizados para realizar tareas específicas, como procesar documentos, administrar bases de datos, gestionar inventarios, realizar operaciones financieras o comunicarse mediante Internet. La auditoría de seguridad de estas aplicaciones consiste en evaluar si fueron diseñadas, configuradas y mantenidas correctamente para proteger la información que procesan.
+              </p>
+              <p>
+                Una aplicación puede presentar vulnerabilidades incluso cuando funciona correctamente desde el punto de vista del usuario. Por ejemplo, un sistema de ventas puede permitir registrar productos y generar facturas, pero tener un error que permita consultar información de otros clientes sin autorización.
+              </p>
+            </div>
+
+            <figure class="p5-img-slot">
+              <img src="../Img/Tf5.jpg" alt="Seguridad en aplicaciones web y OWASP" />
+              <figcaption>Seguridad de Software</figcaption>
+            </figure>
+          </div>
+
+          <div class="p5-two-col">
+            <div class="p5-box">
+              <h4>7.1 Seguridad en el inicio de sesión</h4>
+              <ul class="p5-list">
+                <li>Si las contraseñas se almacenan mediante funciones de hash seguras.</li>
+                <li>Si existen límites para los intentos de inicio de sesión.</li>
+                <li>Si se bloquean o protegen las sesiones inactivas.</li>
+                <li>Si se implementa autenticación multifactor cuando corresponde.</li>
+                <li>Si existe protección frente a intentos automatizados de acceso.</li>
+                <li>Si los mecanismos de recuperación de contraseñas son seguros.</li>
+              </ul>
+            </div>
+
+            <div class="p5-box">
+              <h4>7.2 Validación de datos</h4>
+              <p>
+                Las aplicaciones deben comprobar que la información introducida por los usuarios sea correcta y cumpla con las condiciones establecidas. Por ejemplo, un sistema de registro no debería aceptar caracteres incorrectos en un campo numérico o permitir que un usuario introduzca código malicioso en un formulario. La validación debe realizarse principalmente en el servidor, ya que las restricciones implementadas únicamente en el navegador pueden ser manipuladas.
+              </p>
+            </div>
+
+            <div class="p5-box">
+              <h4>7.3 Protección de bases de datos</h4>
+              <ul class="p5-list">
+                <li>Utilizar cuentas de base de datos con permisos limitados.</li>
+                <li>Evitar utilizar usuarios administradores para operaciones normales.</li>
+                <li>Cifrar información sensible.</li>
+                <li>Realizar copias de seguridad.</li>
+                <li>Registrar operaciones importantes.</li>
+                <li>Utilizar consultas parametrizadas.</li>
+                <li>Mantener actualizado el gestor de bases de datos.</li>
+              </ul>
+            </div>
+
+            <div class="p5-box">
+              <h4>7.4 Comunicaciones y 7.5 Mantenimiento</h4>
+              <p>
+                <strong>Seguridad en las comunicaciones:</strong> HTTPS, basado en TLS, permite proteger las comunicaciones entre el navegador y el servidor mediante cifrado y mecanismos de autenticación, reduciendo el riesgo de interceptación o modificación.
+              </p>
+              <p>
+                <strong>Actualización y mantenimiento del software:</strong> Una aplicación segura necesita mantenimiento continuo para revisar versiones, aplicar parches de seguridad y retirar componentes que ya no reciben soporte.
+              </p>
+            </div>
+          </div>
+
+          <h3>8. Principales vulnerabilidades del software de aplicación según OWASP</h3>
+          <p>
+            La organización OWASP (Open Worldwide Application Security Project) publica investigaciones y recomendaciones orientadas a mejorar la seguridad de las aplicaciones. Su documento OWASP Top 10:2025 identifica diez categorías de riesgos importantes para las aplicaciones web:
+          </p>
+
+          <div class="p5-table-wrap">
+            <table class="p5-table">
+              <thead>
+                <tr>
+                  <th>Vulnerabilidad</th>
+                  <th>Descripción</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Control de acceso deficiente</strong></td>
+                  <td>Permite que usuarios accedan a información o funciones para las que no tienen autorización.</td>
+                </tr>
+                <tr>
+                  <td><strong>Configuración de seguridad incorrecta</strong></td>
+                  <td>Se produce cuando una aplicación tiene configuraciones inseguras o innecesarias.</td>
+                </tr>
+                <tr>
+                  <td><strong>Fallas en la cadena de suministro de software</strong></td>
+                  <td>Se relacionan con componentes, dependencias o procesos de distribución comprometidos.</td>
+                </tr>
+                <tr>
+                  <td><strong>Fallas criptográficas</strong></td>
+                  <td>Ocurren cuando la protección de información mediante cifrado es insuficiente o incorrecta.</td>
+                </tr>
+                <tr>
+                  <td><strong>Inyección</strong></td>
+                  <td>Permite introducir instrucciones maliciosas que pueden ejecutarse en una aplicación o base de datos.</td>
+                </tr>
+                <tr>
+                  <td><strong>Diseño inseguro</strong></td>
+                  <td>Se presenta cuando la aplicación no contempla adecuadamente los riesgos desde su planificación.</td>
+                </tr>
+                <tr>
+                  <td><strong>Fallas de autenticación</strong></td>
+                  <td>Permiten comprometer los mecanismos de identificación y acceso de los usuarios.</td>
+                </tr>
+                <tr>
+                  <td><strong>Fallas de integridad de software o datos</strong></td>
+                  <td>Permiten comprometer la confiabilidad de los programas o de la información.</td>
+                </tr>
+                <tr>
+                  <td><strong>Fallas en registros y alertas de seguridad</strong></td>
+                  <td>Dificultan detectar actividades sospechosas y responder a incidentes.</td>
+                </tr>
+                <tr>
+                  <td><strong>Manejo incorrecto de condiciones excepcionales</strong></td>
+                  <td>Puede provocar errores que expongan información o comprometan el funcionamiento del sistema.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="p5-box">
+            <h4>Ejemplo de una vulnerabilidad: inyección SQL</h4>
+            <p>
+              La inyección SQL es una vulnerabilidad que puede presentarse cuando una aplicación construye consultas a una base de datos utilizando directamente información proporcionada por los usuarios, sin validarla ni parametrizarla correctamente. Un atacante podría intentar introducir instrucciones SQL maliciosas para alterar el comportamiento de una consulta y acceder a información que debería permanecer protegida.
+            </p>
+            <p>
+              Para prevenir este problema se recomienda utilizar consultas preparadas o parametrizadas, validar las entradas y limitar los permisos de las cuentas que se conectan a las bases de datos. Este ejemplo demuestra que la seguridad de una aplicación no depende únicamente de su apariencia o funcionamiento, sino también de la calidad de su programación.
+            </p>
+          </div>
+        </article>
+
+        <!-- 9. TIPOS DE CONTROLES Y 10. MÉTODOS Y TÉCNICAS -->
+        <div class="p5-two-col">
+          <article class="p5-card">
+            <div class="p5-card-title">
+              <span class="p5-tag">09</span>
+              <h2>Tipos de controles utilizados en la auditoría de seguridad</h2>
+            </div>
+            <p>
+              Los controles de seguridad son mecanismos establecidos para prevenir, detectar y corregir situaciones que puedan comprometer la información. Los tres tipos de controles deben trabajar de manera conjunta. Una organización no debería limitarse a prevenir ataques, sino que también necesita detectarlos y disponer de procedimientos para recuperarse.
+            </p>
+
+            <div class="p5-box p5-mb">
+              <strong>9.1 Controles preventivos</strong>
+              <p>Su finalidad es evitar que ocurran incidentes de seguridad.</p>
+              <ul class="p5-list">
+                <li>Contraseñas seguras y autenticación multifactor.</li>
+                <li>Antivirus, cifrado de información y restricciones de acceso.</li>
+                <li>Capacitación de los empleados y actualizaciones de seguridad.</li>
+              </ul>
+            </div>
+
+            <div class="p5-box p5-mb">
+              <strong>9.2 Controles detectivos</strong>
+              <p>Permiten identificar actividades sospechosas, errores o incidentes que ya están ocurriendo o que han ocurrido.</p>
+              <ul class="p5-list">
+                <li>Sistemas de monitoreo y registros de inicio de sesión.</li>
+                <li>Alertas por accesos desconocidos y análisis de tráfico de red.</li>
+                <li>Detección de malware y revisiones periódicas de actividad.</li>
+              </ul>
+            </div>
+
+            <div class="p5-box">
+              <strong>9.3 Controles correctivos</strong>
+              <p>Se utilizan para solucionar problemas identificados y reducir sus consecuencias.</p>
+              <ul class="p5-list">
+                <li>Restauración de copias de seguridad y eliminación de programas maliciosos.</li>
+                <li>Cambio de contraseñas comprometidas y aplicación de parches de seguridad.</li>
+                <li>Recuperación de sistemas afectados y corrección de errores de programación.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="p5-card">
+            <div class="p5-card-title">
+              <span class="p5-tag">10</span>
+              <h2>Métodos y técnicas utilizados durante una auditoría de seguridad</h2>
+            </div>
+            <p>
+              Para evaluar correctamente la seguridad de los datos y las aplicaciones, el auditor utiliza diferentes técnicas que permiten recopilar evidencias y determinar si los controles implementados son adecuados:
+            </p>
+            <ul class="p5-list">
+              <li><strong>Revisión de políticas de seguridad:</strong> consiste en examinar los documentos y procedimientos establecidos por la organización para proteger sus recursos informáticos.</li>
+              <li><strong>Inspección de configuraciones:</strong> permite verificar que los sistemas operativos, aplicaciones, servidores y bases de datos estén configurados correctamente.</li>
+              <li><strong>Análisis de vulnerabilidades:</strong> consiste en utilizar herramientas especializadas para identificar posibles debilidades en los sistemas informáticos.</li>
+              <li><strong>Pruebas de acceso:</strong> permiten comprobar si los permisos asignados a cada usuario corresponden con sus responsabilidades.</li>
+              <li><strong>Revisión de registros (logs):</strong> consiste en analizar los registros de actividad para identificar accesos sospechosos, errores y comportamientos anormales.</li>
+              <li><strong>Pruebas de seguridad de aplicaciones:</strong> permiten evaluar si los programas presentan vulnerabilidades relacionadas con autenticación, validación de datos, permisos o comunicaciones.</li>
+              <li><strong>Entrevistas al personal:</strong> ayudan a conocer cómo los trabajadores utilizan los sistemas y si cumplen con las políticas de seguridad.</li>
+              <li><strong>Verificación de copias de seguridad:</strong> consiste en comprobar que existan respaldos y que la información pueda restaurarse correctamente.</li>
+            </ul>
+            <p class="p5-callout">
+              Estas técnicas permiten obtener evidencias para elaborar un informe de auditoría y recomendar las medidas necesarias para corregir las debilidades encontradas. Es importante señalar que las pruebas técnicas deben realizarse con autorización y dentro del alcance establecido por la organización.
+            </p>
+          </article>
+        </div>
+
+      </div>
+
+      <!-- =======================================================
+           FASE 4: PRIVACIDAD (LEY 81 PANAMÁ), FACTOR HUMANO,
+           INCIDENTES, RECOMENDACIONES, CASO PRÁCTICO Y CONCLUSIÓN
+           ======================================================= -->
+      <div class="p5-phase-block" data-phase="fase4">
+
+        <!-- 11. DATOS PERSONALES Y LEY 81 PANAMÁ + 12. FACTOR HUMANO [IMAGEN 6] -->
+        <article class="p5-card">
+          <div class="p5-card-title">
+            <span class="p5-tag">11–12</span>
+            <h2>Privacidad Digital (Ley 81 de Panamá) y Factor Humano</h2>
+          </div>
+
+          <div class="p5-media-left">
+            <figure class="p5-img-slot">
+              <img src="../Img/Tf6.jpg" alt="Protección de datos personales y responsabilidad del usuario" />
+              <figcaption>Privacidad y Factor Humano</figcaption>
+            </figure>
+            <div>
+              <h3>11. Seguridad de los datos personales y privacidad digital</h3>
+              <p>
+                La protección de los datos personales es una responsabilidad fundamental para cualquier institución que recopile, almacene o procese información de sus usuarios. Los datos personales incluyen información que permite identificar a una persona directamente o mediante la combinación de diferentes elementos (nombre y apellido, número de identificación personal, dirección de residencia, número telefónico, correo electrónico, información bancaria, historial académico, información médica o datos biométricos).
+              </p>
+              <p>
+                La exposición de estos datos puede ocasionar consecuencias importantes, como suplantación de identidad, fraudes, discriminación y pérdida de privacidad. Por esta razón, las organizaciones deben establecer políticas que regulen la recopilación, utilización, almacenamiento, transferencia y eliminación de información personal.
+              </p>
+            </div>
+          </div>
+
+          <div class="p5-two-col p5-mt">
+            <div class="p5-box">
+              <h4>11.1 Protección de datos personales en Panamá</h4>
+              <p>
+                En Panamá existe la Ley 81 del 26 de marzo de 2019, sobre Protección de Datos Personales, que establece principios, derechos, obligaciones y procedimientos relacionados con el tratamiento de información personal. Esta normativa entró en vigencia el 29 de marzo de 2021 y fue reglamentada mediante el Decreto Ejecutivo 285 del 28 de mayo de 2021.
+              </p>
+              <ul class="p5-list">
+                <li>La protección de la privacidad de las personas y el tratamiento adecuado de los datos personales.</li>
+                <li>La importancia del consentimiento del titular cuando corresponda y el uso para finalidades legítimas.</li>
+                <li>La protección y confidencialidad de los datos, junto con los derechos de acceso, rectificación y cancelación.</li>
+              </ul>
+              <p>
+                La normativa también contempla la intervención de la Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI) en materia de protección de datos personales. Esto demuestra que la seguridad de la información no es solamente una cuestión tecnológica, sino también una responsabilidad legal y ética.
+              </p>
+            </div>
+
+            <div class="p5-box">
+              <h4>12. El factor humano y la responsabilidad de los usuarios</h4>
+              <p>
+                Aunque las organizaciones utilicen sistemas de seguridad avanzados, el comportamiento de los usuarios continúa siendo un elemento determinante para proteger la información. Muchas amenazas informáticas aprovechan errores humanos, como abrir archivos desconocidos, compartir contraseñas, utilizar redes Wi-Fi inseguras o proporcionar información a personas que se hacen pasar por trabajadores de soporte técnico.
+              </p>
+              <ul class="p5-list">
+                <li>No compartir credenciales de acceso y bloquear equipos al no utilizarlos.</li>
+                <li>Evitar instalar programas de fuentes desconocidas o conectar dispositivos USB sospechosos.</li>
+                <li>Reportar correos y mensajes fraudulentos, utilizar redes seguras y respetar las políticas de seguridad.</li>
+                <li>Informar inmediatamente sobre cualquier incidente.</li>
+              </ul>
+              <p>
+                Por ello, la ciberseguridad debe entenderse como una responsabilidad compartida entre los administradores, técnicos, auditores y usuarios finales.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 13. INCIDENTES Y 14. RECOMENDACIONES GENERALES -->
+        <div class="p5-two-col">
+          <article class="p5-card">
+            <div class="p5-card-title">
+              <span class="p5-tag">13</span>
+              <h2>¿Qué hacer cuando ocurre un incidente de seguridad informática?</h2>
+            </div>
+            <p>
+              Un incidente de seguridad puede presentarse cuando una cuenta es comprometida, un dispositivo es infectado por malware, se pierde información o se detecta un acceso no autorizado. Ante estas situaciones, es importante actuar rápidamente para evitar que el problema se extienda:
+            </p>
+            <ol class="p5-ol">
+              <li><strong>Identificación del incidente:</strong> reconocer qué ocurrió, qué sistemas están afectados y qué información podría estar comprometida.</li>
+              <li><strong>Contención:</strong> limitar el daño. Por ejemplo, aislar un equipo infectado de la red o bloquear una cuenta comprometida.</li>
+              <li><strong>Investigación:</strong> analizar los registros y recopilar evidencias para determinar cómo ocurrió el incidente.</li>
+              <li><strong>Eliminación de la amenaza:</strong> retirar el malware, corregir la vulnerabilidad o bloquear el acceso utilizado por el atacante.</li>
+              <li><strong>Recuperación:</strong> restaurar los sistemas y la información mediante copias de seguridad confiables, verificando que todo funcione correctamente.</li>
+              <li><strong>Evaluación posterior:</strong> documentar lo sucedido, identificar errores y establecer nuevas medidas para evitar que vuelva a ocurrir.</li>
+            </ol>
+            <p class="p5-callout">
+              Un aspecto importante es que las organizaciones deben contar con un plan de respuesta a incidentes antes de que ocurra una emergencia. Esperar hasta sufrir un ataque puede dificultar considerablemente la recuperación.
+            </p>
+          </article>
+
+          <article class="p5-card">
+            <div class="p5-card-title">
+              <span class="p5-tag">14</span>
+              <h2>Recomendaciones generales para mejorar la seguridad de los datos y las aplicaciones</h2>
+            </div>
+            <p>
+              Para mantener un entorno informático seguro es necesario aplicar medidas de protección de manera continua tanto en empresas como en instituciones educativas y equipos personales:
+            </p>
+            <ul class="p5-list">
+              <li>Implementar contraseñas largas, únicas y difíciles de adivinar, y activar MFA en cuentas importantes.</li>
+              <li>Mantener actualizados sistemas operativos y programas, y utilizar herramientas contra malware.</li>
+              <li>Realizar copias de seguridad periódicas y comprobar su restauración, cifrando archivos confidenciales.</li>
+              <li>Limitar permisos según las funciones de cada trabajador y eliminar cuentas que ya no sean necesarias.</li>
+              <li>Evitar descargas de sitios desconocidos, capacitar sobre phishing y proteger redes inalámbricas.</li>
+              <li>Revisar registros de actividad, implementar respuesta ante incidentes, realizar auditorías periódicas y evitar almacenar información personal innecesaria.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- 15. EJEMPLO PRÁCTICO DE AUDITORÍA EN UNA EMPRESA -->
+        <article class="p5-card">
+          <div class="p5-card-title">
+            <span class="p5-tag">15</span>
+            <h2>Ejemplo práctico de una auditoría de seguridad en una empresa</h2>
+          </div>
+          <p>
+            Para comprender mejor la importancia de este procedimiento, podemos considerar el caso de una empresa que utiliza un sistema informático para administrar clientes, trabajadores, inventarios y operaciones financieras. Durante una auditoría de seguridad, el especialista realiza una evaluación de los equipos, aplicaciones y bases de datos utilizados por la organización.
+          </p>
+
+          <div class="p5-table-wrap">
+            <table class="p5-table">
+              <thead>
+                <tr>
+                  <th>Situación encontrada</th>
+                  <th>Riesgo identificado</th>
+                  <th>Medida correctiva</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Los trabajadores utilizan la misma contraseña en diferentes sistemas.</td>
+                  <td>Robo de múltiples cuentas.</td>
+                  <td>Implementar contraseñas únicas y autenticación multifactor.</td>
+                </tr>
+                <tr>
+                  <td>Las computadoras tienen programas desactualizados.</td>
+                  <td>Explotación de vulnerabilidades conocidas.</td>
+                  <td>Aplicar actualizaciones de seguridad.</td>
+                </tr>
+                <tr>
+                  <td>No existen copias de seguridad recientes.</td>
+                  <td>Pérdida permanente de información.</td>
+                  <td>Establecer respaldos periódicos y pruebas de recuperación.</td>
+                </tr>
+                <tr>
+                  <td>Todos los empleados pueden consultar información financiera.</td>
+                  <td>Acceso no autorizado a datos confidenciales.</td>
+                  <td>Establecer permisos según los cargos.</td>
+                </tr>
+                <tr>
+                  <td>No se revisan los registros de actividad.</td>
+                  <td>Dificultad para detectar accesos sospechosos.</td>
+                  <td>Implementar monitoreo y revisión de registros.</td>
+                </tr>
+                <tr>
+                  <td>La aplicación permite introducir datos sin validación suficiente.</td>
+                  <td>Inyección y manipulación de información.</td>
+                  <td>Implementar validaciones y consultas parametrizadas.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>
+            Después de identificar estos problemas, el auditor elabora un informe donde describe las vulnerabilidades encontradas, sus posibles consecuencias y las recomendaciones para solucionarlas. Posteriormente, la organización debe aplicar las medidas correctivas y realizar nuevas verificaciones para comprobar que los riesgos hayan sido reducidos. Este ejemplo demuestra que una auditoría no se limita a señalar errores, sino que permite establecer soluciones concretas para mejorar la seguridad de la información.
+          </p>
+        </article>
+
+        <!-- CONCLUSIÓN -->
+        <article class="p5-conclusion-card">
+          <h2>Conclusión</h2>
+          <p>
+            La auditoría de la seguridad de los datos y del software de aplicación representa un elemento fundamental para garantizar la protección de la información dentro de cualquier organización. A través de este proceso es posible identificar vulnerabilidades, evaluar los controles existentes y determinar si los sistemas informáticos cuentan con las medidas necesarias para prevenir accesos no autorizados, pérdidas de información y ataques cibernéticos.
+          </p>
+          <p>
+            A lo largo de esta investigación se pudo comprender que la ciberseguridad no depende únicamente de utilizar antivirus o instalar programas de protección, sino que requiere un conjunto de medidas que deben trabajar de manera conjunta. La utilización de contraseñas seguras, la autenticación multifactor, el cifrado de información, las copias de seguridad y las actualizaciones periódicas son algunas de las prácticas que permiten reducir considerablemente los riesgos digitales.
+          </p>
+          <p>
+            También es importante reconocer que el factor humano tiene una gran influencia en la seguridad informática. Muchos incidentes ocurren porque los usuarios desconocen las amenazas existentes o no aplican correctamente las medidas de protección. Por esta razón, la capacitación y la responsabilidad de cada persona son aspectos indispensables para mantener un entorno digital seguro.
+          </p>
+          <p>
+            Por otra parte, la auditoría del software de aplicación permite comprobar que los programas utilizados por las organizaciones estén correctamente desarrollados, configurados y mantenidos. Una aplicación que no cuenta con mecanismos adecuados de autenticación, validación y control de acceso puede convertirse en una puerta de entrada para los ciberdelincuentes, poniendo en peligro grandes cantidades de información.
+          </p>
+          <p>
+            Finalmente, se puede concluir que proteger los datos es una responsabilidad permanente que requiere planificación, supervisión y actualización constante. Las amenazas informáticas evolucionan continuamente, por lo que las organizaciones deben mantenerse preparadas para prevenir incidentes, responder ante posibles ataques y recuperar sus sistemas cuando sea necesario. Implementar una cultura de ciberseguridad no solamente permite proteger los recursos tecnológicos, sino que también genera confianza, garantiza la privacidad de los usuarios y contribuye al funcionamiento seguro y eficiente de las instituciones.
+          </p>
+        </article>
+
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Universidad ISAE &bull; Auditoría de Sistemas I &bull; Auditoría de la Seguridad de los Datos y del Software de Aplicación</p>
+    </div>
+  </footer>
+
+  <script src="../Js/menu-proyectos.js"></script>
+  <script src="../Js/Final.js"></script>
+</body>
+</html>

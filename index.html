@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Corporativo | Lobby de Proyectos</title>
+  
+  <!-- Tipografías de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- CSS GLOBAL E INCORPORADO PARA EVITAR ERRORES DE RUTA -->
+  <style>
+    :root {
+      --navy-950: #0a1120;
+      --navy-900: #0f172a;
+      --navy-800: #1e293b;
+      --navy-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-300: #cbd5e1;
+      --slate-200: #e2e8f0;
+      --slate-100: #f1f5f9;
+      --bg-page: #f8fafc;
+      --white: #ffffff;
+      --gold-600: #b45309;
+      --gold-500: #c59b27;
+      --gold-100: #fef3c7;
+      --emerald-700: #047857;
+      --emerald-100: #d1fae5;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 16px 36px rgba(15, 23, 42, 0.12);
+      --radius-md: 10px;
+      --radius-lg: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--navy-800);
+      line-height: 1.7;
+      font-size: 15.5px;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* BARRA DE NAVEGACIÓN CORPORATIVA */
+    .topbar {
+      background-color: var(--navy-900);
+      color: var(--white);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    .topbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--gold-500), #9a7414);
+      color: var(--navy-950);
+      font-weight: 700;
+      font-size: 16px;
+      display: grid;
+      place-items: center;
+      letter-spacing: 0.5px;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 20px; /* Título superior más grande */
+      font-weight: 750;
+      letter-spacing: 1px;
+      color: var(--white);
+    }
+
+    .brand-sub {
+      font-size: 15px; /* Subtítulo superior más grande */
+      color: var(--slate-300);
+    }
+
+/* Estilo para el contenedor y tamaño del logo */
+    .brand img {
+      width: 100px;  /* Ancho del cuadro del logo */
+      height: 100px; /* Alto del cuadro del logo */
+      object-fit: contain;
+      border-radius: 8px;
+    }
+
+    .nav-tabs {
+      display: flex;
+      gap: 8px;
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--slate-200);
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+
+    .nav-btn:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--white);
+    }
+
+    .nav-btn.active {
+      background: var(--gold-500);
+      border-color: var(--gold-500);
+      color: var(--navy-950);
+      font-weight: 600;
+    }
+
+    /* ESTILOS ESPECÍFICOS DEL LOBBY */
+    .lobby-hero {
+      background: linear-gradient(180deg, var(--navy-900) 0%, #162238 62%, var(--bg-page) 62%);
+      padding: 56px 0 64px;
+      min-height: calc(100vh - 130px);
+    }
+
+    .badge-gold {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      color: var(--gold-500);
+      background: rgba(197, 155, 39, 0.14);
+      border: 1px solid rgba(197, 155, 39, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+/* TAMAÑOS AMPLIADOS PARA LAS LETRAS */
+    .lobby-hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 46px; /* Letras del título más grandes */
+      color: var(--white);
+      margin-bottom: 12px;
+      line-height: 1.2;
+    }
+
+    .hero-desc {
+      color: var(--slate-300);
+      max-width: 780px;
+      font-size: 18px; /* Descripción más legible y grande */
+      margin-bottom: 38px;
+    }
+
+    .table-1x5-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      padding-bottom: 8px;
+    }
+
+    .matrix-1x5 {
+      width: 100%;
+      min-width: 1050px;
+      border-collapse: separate;
+      border-spacing: 14px 0;
+      table-layout: fixed;
+    }
+
+    .project-cell {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      vertical-align: top;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      height: 310px;
+      position: relative;
+    }
+
+    .project-cell.active-project {
+      border-top: 4px solid var(--gold-500);
+      cursor: pointer;
+    }
+
+    .project-cell.active-project:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--gold-500);
+    }
+
+    .project-cell.upcoming-project {
+      background: #f8fafc;
+      border-top: 4px solid var(--slate-300);
+      opacity: 0.88;
+      cursor: pointer;
+    }
+
+    .project-cell.upcoming-project:hover {
+      opacity: 1;
+      transform: translateY(-3px);
+    }
+
+    .cell-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .project-num {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--slate-500);
+    }
+
+    .status-pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .status-available {
+      background: var(--emerald-100);
+      color: var(--emerald-700);
+    }
+
+    .status-soon {
+      background: var(--slate-200);
+      color: var(--slate-600);
+    }
+
+    .project-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy-900);
+      line-height: 1.35;
+      margin-bottom: 12px;
+    }
+
+    .project-summary {
+      font-size: 13.5px;
+      color: var(--slate-600);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .cell-footer {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      border-top: 1px solid var(--slate-100);
+      padding-top: 12px;
+    }
+
+    .action-link {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--gold-600);
+    }
+
+    .action-muted {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--slate-500);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--navy-900);
+      color: var(--white);
+      border-left: 4px solid var(--gold-500);
+      padding: 14px 20px;
+      border-radius: 8px;
+      box-shadow: var(--shadow-lg);
+      font-size: 14px;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: all 0.25s ease;
+      z-index: 200;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .footer {
+      background: var(--navy-950);
+      color: var(--slate-500);
+      text-align: center;
+      padding: 20px 0;
+      font-size: 13px;
+    }
+    /* BOTÓN DE 3 RAYAS HORIZONTALES Y MENÚ DESPLEGABLE */
+.burger-menu-wrapper {
+  position: relative;
+  margin-left: auto;
+}
+
+.burger-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.burger-btn:hover {
+  background: rgba(197, 155, 39, 0.18);
+  border-color: var(--gold-500);
+}
+
+.burger-line {
+  width: 20px;
+  height: 2px;
+  background-color: var(--white);
+  border-radius: 2px;
+  display: block;
+}
+
+.burger-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  min-width: 265px;
+  background: var(--navy-900);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-top: 3px solid var(--gold-500);
+  border-radius: 10px;
+  padding: 8px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 300;
+}
+
+.burger-dropdown.open {
+  display: flex;
+}
+
+.burger-dropdown-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: var(--gold-500);
+  padding: 6px 12px 4px;
+}
+
+.burger-link {
+  color: var(--slate-200);
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 500;
+  padding: 9px 12px;
+  border-radius: 7px;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.burger-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+}
+
+.burger-link.is-current {
+  background: var(--gold-500);
+  color: var(--navy-950);
+  font-weight: 700;
+}
+  </style>
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN CORPORATIVA -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="btn-logo-lobby" role="button" tabindex="0">
+        <img src="Img/Logo.png" alt="Logo"/>
+        <div class="brand-text">
+          <span class="brand-title">Lobby Principal</span>
+          <span class="brand-sub">Portal de Tareas</span>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Navegación principal">
+        <!--button class="nav-btn active" type="button">Lobby (Matriz 1×5)</button-->
+      </nav>
+    </div>
+  </header>
+
+  <!-- VISTA: LOBBY EMPRESARIAL CON TABLA 1x5 -->
+  <main class="view active">
+    <section class="lobby-hero">
+      <div class="container">
+        <span class="badge-gold">PORTAFOLIO ESTRATÉGICO DE TECNOLOGÍA</span>
+        <h1>Lobby Principal de Tareas</h1>
+        <p class="hero-desc">
+          Seleccione una tarea para comenzar a leer su contenido.
+        </p>
+
+        <!-- TABLA 1x5 DE PROYECTOS -->
+        <div class="table-1x5-wrapper">
+          <table class="matrix-1x5" aria-label="Matriz de proyectos 1 por 5">
+            <tbody>
+              <tr>
+                <!-- COLUMNA 1: PROYECTO 01 (Lleva a Pages/auditoria.html) -->
+                <td class="project-cell active-project" id="card-proyecto-1" role="button" tabindex="0">
+                  <div class="cell-header">
+                    <span class="project-num">PROYECTO 01</span>
+                    <span class="status-pill status-available">Disponible</span>
+                  </div>
+                  <h2 class="project-title">Auditoría de Sistemas Informáticos</h2>
+                  <p class="project-summary">
+                    Evaluación integral de infraestructura TI, Tríada CIA, riesgos computacionales, laboratorio práctico, caso SWIFT y política de contraseñas.
+                  </p>
+                  <div class="cell-footer">
+                    <span class="action-link">Abrir informe completo &rarr;</span>
+                  </div>
+                </td>
+
+                  <!-- COLUMNA 2: PROYECTO 02 (ACTIVO -> Lleva a Pages/Controles.html) -->
+                  <td class="project-cell active-project" id="card-proyecto-2" role="button" tabindex="0">
+                    <div class="cell-header">
+                      <span class="project-num">PROYECTO 02</span>
+                      <span class="status-pill status-available">Disponible</span>
+                    </div>
+                    <h2 class="project-title">Auditoría y Evaluación de Controles</h2>
+                    <p class="project-summary">
+                      Taxonomía de controles, ciclo de vida, evaluación en laboratorios, respuesta ante ransomware, arquitecturas TI, KPIs y factor humano.
+                    </p>
+                    <div class="cell-footer">
+                      <span class="action-link">Abrir informe completo &rarr;</span>
+                    </div>
+                  </td>
+
+               
+                  <!-- COLUMNA 3: PROYECTO 03 (ACTIVO -> Lleva a Pages/SeguridadFisica.html) -->
+                  <td class="project-cell active-project" id="card-proyecto-3" role="button" tabindex="0">
+                    <div class="cell-header">
+                      <span class="project-num">PROYECTO 03</span>
+                      <span class="status-pill status-available">Disponible</span>
+                    </div>
+                    <h2 class="project-title">Auditoría de Seguridad Física y del Personal</h2>
+                    <p class="project-summary">
+                      Salvaguardas físicas, señales de alerta del personal, segregación de funciones, mínimo privilegio, checklists y debate humano vs. tecnología.
+                    </p>
+                    <div class="cell-footer">
+                      <span class="action-link">Abrir informe completo &rarr;</span>
+                    </div>
+                  </td>
+
+                <!-- COLUMNA 4: PRÓXIMAMENTE -->
+                  <td class="project-cell active-project" id="card-proyecto-4" role="button" tabindex="0">
+                    <div class="cell-header">
+                      <span class="project-num">PROYECTO 04</span>
+                      <span class="status-pill status-available">Disponible</span>
+                    </div>
+                    <h2 class="project-title">Seguridad de Datos y Software</h2>
+                    <p class="project-summary">
+                      Tríada CID, Red Flags, respaldos y continuidad, casos académico y de base de datos, auditoría simulada de biblioteca y conclusiones.
+                    </p>
+                    <div class="cell-footer">
+                      <span class="action-link">Abrir informe completo &rarr;</span>
+                    </div>
+                  </td>
+
+                <!-- COLUMNA 5: PRÓXIMAMENTE -->
+                <!-- COLUMNA 5: PROYECTO 05 (TRABAJO FINAL) -->
+                <td class="project-cell active-project" id="card-proyecto-5" role="button" tabindex="0">
+                  <div class="cell-header">
+                    <span class="project-num">PROYECTO 05</span>
+                    <span class="status-pill status-available">Disponible</span>
+                  </div>
+                  <h2 class="project-title">Trabajo Final: Datos y Aplicaciones</h2>
+                  <p class="project-summary">
+                    Investigación completa de Auditoría de Sistemas I: Tríada CIA, amenazas, MFA, cifrado 3-2-1, OWASP, Ley 81 de Panamá y caso práctico.
+                  </p>
+                  <div class="cell-footer">
+                    <span class="action-link">Abrir informe completo &rarr;</span>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- NOTIFICACIÓN FLOTANTE (TOAST) -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="container">
+      <p>Portal de Tareas &bull; Confeccionado por Juan Donado 8-1030-1611</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPT INCORPORADO PARA EL LOBBY -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const cardProyecto1 = document.getElementById("card-proyecto-1");
+      const upcomingProjects = document.querySelectorAll(".upcoming-project");
+      const toast = document.getElementById("toast");
+      const btnLogoLobby = document.getElementById("btn-logo-lobby");
+
+      let toastTimer = null;
+
+      function showToast(projectName) {
+        if (!toast) return;
+        toast.textContent = `${projectName} — Módulo en preparación (Próximamente).`;
+        toast.classList.add("show");
+
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove("show");
+        }, 3200);
+      }
+
+      if (cardProyecto1) {
+        cardProyecto1.addEventListener("click", () => {
+          window.location.href = "Pages/auditoria.html";
+        });
+        cardProyecto1.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            window.location.href = "Pages/auditoria.html";
+          }
+        });
+      }
+      
+
+      if (btnLogoLobby) {
+        btnLogoLobby.addEventListener("click", () => {
+          window.location.href = "index.html";
+        });
+      }
+        const cardProyecto2 = document.getElementById("card-proyecto-2");
+
+        if (cardProyecto2) {
+          cardProyecto2.addEventListener("click", () => {
+            window.location.href = "Pages/Controles.html";
+          });
+          cardProyecto2.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+              event.preventDefault();
+              window.location.href = "Pages/Controles.html";
+            }
+          });
+        }
+
+        const cardProyecto3 = document.getElementById("card-proyecto-3");
+        if (cardProyecto3) {
+          cardProyecto3.addEventListener("click", () => {
+            window.location.href = "Pages/Fisica.html";
+          });
+          cardProyecto3.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+              event.preventDefault();
+              window.location.href = "Pages/Fisica.html";
+            }
+          });
+        }
+
+                const cardProyecto4 = document.getElementById("card-proyecto-4");
+        if (cardProyecto4) {
+          cardProyecto4.addEventListener("click", () => {
+            window.location.href = "Pages/Soft.html";
+          });
+          cardProyecto4.addEventListener("keydown", (event) => {
+            if (event.key === "Enter" || event.key === " ") {
+              event.preventDefault();
+              window.location.href = "Pages/Final.html";
+            }
+          });
+
+          const cardProyecto5 = document.getElementById("card-proyecto-5");
+          if (cardProyecto5) {
+            cardProyecto5.addEventListener("click", () => {
+              window.location.href = "Pages/Final.html";
+            });
+            cardProyecto5.addEventListener("keydown", (event) => {
+              if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                window.location.href = "Pages/Final.html";
+              }
+            });
+          }
+        }
+      upcomingProjects.forEach((cell) => {
+        cell.addEventListener("click", () => {
+          const projectName = cell.getAttribute("data-project") || "Este proyecto";
+          showToast(projectName);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

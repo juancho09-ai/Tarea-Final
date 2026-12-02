@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyecto 02 | Auditoría y Evaluación de Controles en Sistemas de Información</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../Css/Controles.css" />
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="../index.html" class="brand">
+        <div class="brand-mark">ISAE</div>
+        <div class="brand-text">
+          <span class="brand-title">AUDITORIA DE SISTEMAS</span>
+          <span class="brand-sub">Proyecto 02</span>
+        </div>
+      </a>
+
+      <nav class="nav-tabs" aria-label="Navegación principal">
+        <a href="../index.html" class="nav-btn">Volver al lobby</a>
+        <a href="auditoria.html" class="nav-btn">Proyecto 01</a>
+        <span class="nav-btn active">Proyecto 02</span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ENCABEZADO Y 4 DIVISIONES PRINCIPALES -->
+  <section class="p2-hero">
+    <div class="container">
+      <div class="p2-top-actions">
+        <a href="../index.html" class="p2-back-link">&larr; Volver al Lobby Principal</a>
+        <span class="p2-badge">PROYECTO 02 &bull; EVALUACIÓN DE CONTROLES</span>
+      </div>
+
+      <h1>Informe de Auditoría y Evaluación de Controles en Sistemas de Información</h1>
+      <p class="p2-hero-lead">
+        Marco teórico, taxonomía de salvaguardas, ciclo de vida de operaciones, evaluación académica, respuesta ante ransomware, arquitecturas institucionales, factor humano y recomendaciones estratégicas.
+      </p>
+
+      <div class="division-nav" aria-label="Divisiones del informe">
+        <a href="#div-1" class="division-chip">
+          <span>DIVISIÓN I</span>
+          <strong>Fundamentos y Ciclo de Vida</strong>
+        </a>
+        <a href="#div-2" class="division-chip">
+          <span>DIVISIÓN II</span>
+          <strong>Evaluación en Entornos Académicos</strong>
+        </a>
+        <a href="#div-3" class="division-chip">
+          <span>DIVISIÓN III</span>
+          <strong>Incidentes y Arquitectura TI</strong>
+        </a>
+        <a href="#div-4" class="division-chip">
+          <span>DIVISIÓN IV</span>
+          <strong>Factor Humano y Conclusiones</strong>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <main class="p2-main">
+    <div class="container">
+
+      <!-- =======================================================
+           DIVISIÓN I: FUNDAMENTACIÓN TEÓRICA Y CICLO DE VIDA
+           ======================================================= -->
+      <div id="div-1" class="division-banner">
+        <h2>División I: Fundamentación Teórica y Ciclo de Vida de Operaciones</h2>
+        <span class="div-tag">Secciones 1 y 2</span>
+      </div>
+
+      <!-- SECCIÓN 1 -->
+      <article class="p2-panel">
+        <h3>1. Fundamentación Teórica y Taxonomía de los Controles</h3>
+
+        <!-- APARTADO IMAGEN 1 (DERECHA) -->
+        <div class="p2-aside-grid">
+          <div>
+            <p>
+              En el entorno institucional y académico actual, la infraestructura tecnológica constituye el eje central sobre el cual se almacenan, procesan y administran los activos de información críticos. Tal como establecen los principios de auditoría de sistemas, la protección de estos activos requiere la implementación coordinada de mecanismos técnicos, normativos y físicos diseñados para preservar las tres dimensiones fundamentales de la seguridad de la información: confidencialidad, integridad y disponibilidad.
+            </p>
+            <p>
+              Un control en auditoría de sistemas se define formalmente como el conjunto de políticas, procedimientos, mecanismos técnicos y salvaguardas físicas orientados a garantizar que las operaciones tecnológicas se alineen con los objetivos de la organización, reduciendo a niveles aceptables los riesgos de error, fraude, acceso no autorizado e interrupciones operativas. Para el auditor de sistemas, la validez de un control no radica únicamente en su documentación formal, sino en su aplicación efectiva, su revisión periódica y la generación continua de evidencia auditable de cumplimiento.
+            </p>
+          </div>
+
+          <figure class="p2-img-box">
+            <img src="../Img/controles1.png" alt="Taxonomía de controles y seguridad de la información" />
+            <figcaption>Taxonomía de Controles</figcaption>
+          </figure>
+        </div>
+
+        <h4>1.1 Clasificación Funcional de los Controles</h4>
+        <p>Los controles de seguridad se estructuran en una arquitectura jerárquica y complementaria según la etapa del evento de riesgo en la que intervienen:</p>
+        <div class="func-list">
+          <div class="func-card">
+            <strong>Controles Preventivos</strong>
+            <p>Diseñados para actuar con anterioridad a la materialización de una amenaza, impidiendo que el evento no deseado ocurra. Su objetivo primordial es reducir la probabilidad de ocurrencia de un incidente. Entre sus implementaciones clave se destacan los cortafuegos (firewalls), la autenticación multifactor (MFA) y las matrices de permisos de acceso basadas en roles.</p>
+          </div>
+          <div class="func-card">
+            <strong>Controles Detectivos</strong>
+            <p>Operan durante o inmediatamente después de la ocurrencia de un evento, identificando anomalías o accesos no autorizados en tiempo real o diferido para activar los protocolos de alerta correspondientes. Ejemplos representativos incluyen las bitácoras de auditoría (logs de actividad), los sistemas de videovigilancia y los sensores de detección de intromisiones.</p>
+          </div>
+          <div class="func-card">
+            <strong>Controles Correctivos</strong>
+            <p>Intervienen una vez detectada una falla, vulneración o interrupción, con el propósito de mitigar el impacto, erradicar la causa raíz y restablecer la operación normal de los servicios. La restauración de copias de respaldo (backups) y la reconstrucción de servidores comprometidos constituyen salvaguardas correctivas fundamentales.</p>
+          </div>
+        </div>
+
+        <h4>1.2 Salvaguardas Físicas y Lógicas</h4>
+        <p>La protección integral exige la convergencia entre el entorno tangible y las salvaguardas lógicas del software:</p>
+
+        <div class="two-col">
+          <div class="soft-box">
+            <h4>Salvaguardas Físicas</h4>
+            <ol class="p2-ol">
+              <li><strong>Control de Accesos Perimetrales:</strong> Puertas de seguridad con cerraduras de alta resistencia y mecanismos de autenticación biométrica o tarjetas de proximidad para restringir el ingreso a centros de datos y laboratorios exclusivamente al personal autorizado.</li>
+              <li><strong>Sistemas de Videovigilancia (CCTV):</strong> Cámaras estratégicamente ubicadas en puntos de acceso y salas de servidores para registrar el flujo de personas y disuadir accesos no autorizados.</li>
+              <li><strong>Sistemas de Protección contra Incendios:</strong> Extintores especializados para equipos electrónicos (como gas FM-200 o CO2), detectores de humo y señalización de evacuación conforme a normativas de seguridad industrial.</li>
+              <li><strong>Climatización y Control Ambiental:</strong> Sistemas de aire acondicionado de precisión diseñados para mantener niveles óptimos de temperatura y humedad, previniendo el sobrecalentamiento y el deterioro prematuro del hardware.</li>
+              <li><strong>Infraestructura de Alimentación Ininterrumpida:</strong> Sistemas de UPS (Uninterruptible Power Supply) y reguladores de voltaje que protegen los equipos contra variaciones eléctricas y garantizan el apagado controlado o la continuidad operativa ante cortes de energía.</li>
+            </ol>
+          </div>
+
+          <div class="soft-box">
+            <h4>Salvaguardas Lógicas</h4>
+            <ol class="p2-ol">
+              <li><strong>Autenticación y Gestión de Identidades:</strong> Esquemas de acceso mediante usuario y contraseña robusta, complementados con autenticación multifactor (MFA) para validar la identidad de los operadores.</li>
+              <li><strong>Control de Acceso Basado en Roles (RBAC):</strong> Asignación de privilegios basada en el principio de mínimo privilegio, asegurando que cada usuario acceda únicamente a los datos e interfaces estrictamente necesarios para sus funciones.</li>
+              <li><strong>Filtrado de Red (Firewalls):</strong> Dispositivos y software encargados de inspeccionar el tráfico entrante y saliente, bloqueando conexiones no autorizadas o maliciosas.</li>
+              <li><strong>Protección de Endpoints y Antivirus:</strong> Soluciones de seguridad desplegadas en las estaciones de trabajo para detectar, poner en cuarentena y neutralizar código malicioso (malware).</li>
+              <li><strong>Cifrado de Datos:</strong> Encriptación de discos completos y canales de transmisión para garantizar que la información permanezca ilegible en caso de robo de equipos o interceptación de red.</li>
+            </ol>
+          </div>
+        </div>
+
+        <h4>1.3 Gobernanza y Controles Administrativos</h4>
+        <p>
+          Los controles administrativos constituyen el marco rector de la seguridad institucional, definiendo las normas de conducta, la asignación de responsabilidades y la estructura organizativa requerida para gestionar el riesgo tecnológico. La ausencia de controles administrativos invalida la efectividad de las soluciones técnicas más avanzadas, ya que estas pueden ser configuradas incorrectamente, ignoradas o eludidas por el personal.
+        </p>
+        <p>
+          Entre los elementos clave de la gobernanza administrativa se incluyen la formulación de políticas de contraseñas, los procedimientos formalizados para la gestión del ciclo de vida de usuarios (altas, modificaciones y bajas), las políticas de clasificación de la información, los programas continuos de concientización en seguridad, los planes de continuidad del negocio (BCP) y los acuerdos de uso aceptable de los recursos informáticos.
+        </p>
+      </article>
+
+      <!-- SECCIÓN 2 -->
+      <article class="p2-panel">
+        <h3>2. Controles en el Ciclo de Vida de Sistemas y Operaciones</h3>
+
+        <!-- APARTADO IMAGEN 2 (IZQUIERDA) -->
+        <div class="p2-aside-grid img-left">
+          <figure class="p2-img-box">
+            <img src="../Img/controles2.png" alt="Entornos de desarrollo y producción en sistemas" />
+            <figcaption>Ciclo de Vida y Entornos</figcaption>
+          </figure>
+
+          <div>
+            <h4>2.1 Verificaciones de Preinstalación</h4>
+            <p>
+              Los controles de preinstalación consisten en la evaluación rigurosa efectuada con carácter previo a la incorporación o despliegue de cualquier componente tecnológico (hardware, sistemas operativos o aplicaciones). Su propósito es verificar la compatibilidad, seguridad y licenciamiento de los recursos, abarcando la revisión de especificaciones técnicas, el análisis de integridad de los instaladores mediante firmas digitales y la validación previa del entorno eléctrico y de red.
+            </p>
+
+            <h4>2.2 Entornos de Desarrollo versus Entornos de Producción</h4>
+            <p>
+              La separación estricta entre los ambientes de desarrollo y producción constituye un principio de control fundamental para mitigar la introducción de fallas o vulnerabilidades en la operación institucional:
+            </p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="p2-table">
+            <thead>
+              <tr>
+                <th>Dimensión de Control</th>
+                <th>Entorno de Desarrollo</th>
+                <th>Entorno de Producción</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Objetivo Principal</strong></td>
+                <td>Diseñar, codificar, probar y validar la funcionalidad y seguridad del software.</td>
+                <td>Garantizar la operación continua, estable y segura de los servicios institucionales.</td>
+              </tr>
+              <tr>
+                <td><strong>Mecanismos de Control</strong></td>
+                <td>Revisión de código fuente, control de versiones, pruebas funcionales y de penetración, separación de ambientes de pruebas.</td>
+                <td>Gestión estricta de accesos, monitoreo de rendimiento, ejecución de copias de seguridad y registro de auditoría (logging).</td>
+              </tr>
+              <tr>
+                <td><strong>Gestión de Cambios</strong></td>
+                <td>Permite modificaciones frecuentes y pruebas iterativas bajo supervisión del equipo de desarrollo.</td>
+                <td>Requiere autorización formal, ventana de mantenimiento programada y pruebas de regresión previas al despliegue.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4>2.3 Controles de Procesamiento y Operación</h4>
+        <p>
+          Los controles de procesamiento aseguran que las transacciones e ingresos de datos sean tratados de manera exacta, completa, autorizada y consistente. Incluyen validaciones sintácticas y semánticas en formularios de entrada, comprobaciones de límites y tipos de datos, controles de totales de lote y detección de registros duplicados (como evitar la doble matriculación de un estudiante o asignaciones presupuestarias inexistentes).
+        </p>
+        <p>
+          Por su parte, los controles de operación garantizan la estabilidad y disponibilidad diaria de la infraestructura mediante la ejecución planificada de tareas automáticas, la supervisión continua del rendimiento de servidores y redes, el mantenimiento preventivo del hardware y la gestión estructurada de la capacidad de almacenamiento.
+        </p>
+
+        <h4>2.4 Matriz de Riesgos en Microcomputadores</h4>
+        <p>El uso extendido de estaciones de trabajo y computadoras portátiles introduce vulnerabilidades específicas que requieren salvaguardas dedicadas:</p>
+        <ul class="p2-list">
+          <li><strong>Infección por Malware y Ransomware:</strong> Mitigado mediante la centralización de parches de seguridad y soluciones EDR (Endpoint Detection and Response).</li>
+          <li><strong>Fuga de Información:</strong> Controlado a través del bloqueo de puertos USB, políticas de cifrado de disco (BitLocker) y restricciones en clientes de correo.</li>
+          <li><strong>Acceso No Autorizado:</strong> Prevenido mediante el bloqueo automático de sesión por inactividad y contraseñas de alta complejidad.</li>
+          <li><strong>Pérdida de Datos por Fallas Físicas:</strong> Mitigado mediante la sincronización automática con repositorios institucionales respaldados.</li>
+        </ul>
+      </article>
+
+      <!-- =======================================================
+           DIVISIÓN II: EVALUACIÓN PRÁCTICA EN ENTORNOS ACADÉMICOS
+           ======================================================= -->
+      <div id="div-2" class="division-banner">
+        <h2>División II: Evaluación Práctica en Entornos Académicos</h2>
+        <span class="div-tag">Sección 3</span>
+      </div>
+
+      <article class="p2-panel">
+        <h3>3. Evaluación Práctica en Entornos Académicos</h3>
+
+        <h4>3.1 Identificación de Controles y Vulnerabilidades en Laboratorios</h4>
+        <p>
+          La inspección de un laboratorio de informática universitario revela la interacción directa entre las medidas de seguridad instaladas y los riesgos operativos derivados del uso masivo por parte de estudiantes y docentes:
+        </p>
+
+        <div class="table-wrap">
+          <table class="p2-table">
+            <thead>
+              <tr>
+                <th>Categoría de Control</th>
+                <th>Salvaguarda Evaluada</th>
+                <th>Función Operativa y Observación</th>
+                <th>Valoración Institucional</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Físico</td>
+                <td>Cerraduras y Control de Llaves</td>
+                <td>Restringe el acceso fuera de horarios de clase.</td>
+                <td>Adecuado si existe registro estricto de custodia.</td>
+              </tr>
+              <tr>
+                <td>Físico</td>
+                <td>Sistemas de Climatización</td>
+                <td>Mantiene la temperatura operativa recomendada para los procesadores.</td>
+                <td>Requiere plan de mantenimiento preventivo.</td>
+              </tr>
+              <tr>
+                <td>Físico</td>
+                <td>Unidades UPS y Reguladores</td>
+                <td>Filtran picos de voltaje y proveen respaldo eléctrico temporal.</td>
+                <td>Requiere comprobación periódica de baterías.</td>
+              </tr>
+              <tr>
+                <td>Lógico</td>
+                <td>Dominio de Cuentas Individuales</td>
+                <td>Autentica a los usuarios y restringe derechos de administración local.</td>
+                <td>Crítico para evitar cambios de configuración.</td>
+              </tr>
+              <tr>
+                <td>Lógico</td>
+                <td>Antivirus Centralizado</td>
+                <td>Detecta y elimina archivos maliciosos en tiempo real.</td>
+                <td>Debe contar con firmas actualizadas al día.</td>
+              </tr>
+              <tr>
+                <td>Lógico</td>
+                <td>Cortafuegos de Red</td>
+                <td>Bloquea puertos innecesarios y tráfico sospechoso.</td>
+                <td>Adecuado con reglas de filtrado vigentes.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- APARTADO IMAGEN 3 (DERECHA) -->
+        <div class="p2-aside-grid">
+          <div>
+            <h4>Diagnóstico de Riesgos Críticos en Laboratorios</h4>
+            <ol class="p2-ol">
+              <li><strong>Sistemas Operativos Desactualizados:</strong> Expone la red a exploits conocidos. Medida: Implementar un servidor de despliegue centralizado de parches (WSUS).</li>
+              <li><strong>Bajo Rendimiento de Equipos:</strong> Interrumpe el desarrollo del proceso de enseñanza. Medida: Programar mantenimiento de hardware y depuración de almacenamiento local.</li>
+              <li><strong>Ausencia de Software Académico Autorizado:</strong> Fomenta la descarga e instalación no autorizada de programas. Medida: Crear un repositorio institucional de aplicaciones aprobadas.</li>
+            </ol>
+          </div>
+
+          <figure class="p2-img-box">
+            <img src="../Img/Controles3.jpg" alt="Auditoría de laboratorio de informática universitario" />
+            <figcaption>Laboratorio Académico</figcaption>
+          </figure>
+        </div>
+
+        <h4>3.2 Clasificación Fundamentada de Mecanismos de Seguridad</h4>
+        <p>A continuación se presenta la matriz de clasificación de controles según su función primaria de protección:</p>
+
+        <div class="table-wrap">
+          <table class="p2-table">
+            <thead>
+              <tr>
+                <th>Mecanismo de Seguridad</th>
+                <th>Clasificación Funcional</th>
+                <th>Justificación Técnica</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Software Antivirus</td>
+                <td>Preventivo (P)</td>
+                <td>Intercepta y bloquea la ejecución de código malicioso antes de la infección del sistema.</td>
+              </tr>
+              <tr>
+                <td>Copias de Seguridad (Backups)</td>
+                <td>Correctivo (C)</td>
+                <td>Permite la reconstrucción y recuperación de archivos tras una pérdida masiva o cifrado no autorizado.</td>
+              </tr>
+              <tr>
+                <td>Cámaras de Videovigilancia</td>
+                <td>Detectivo (D)</td>
+                <td>Registra en video eventos físicos y accesos no autorizados para su posterior análisis e identificación.</td>
+              </tr>
+              <tr>
+                <td>Registros de Acceso (Logs)</td>
+                <td>Detectivo (D)</td>
+                <td>Almacena la trazabilidad de eventos, direcciones IP y credenciales utilizadas durante las sesiones.</td>
+              </tr>
+              <tr>
+                <td>Cortafuegos (Firewall)</td>
+                <td>Preventivo (P)</td>
+                <td>Aplica reglas de filtrado para rechazar conexiones no permitidas antes de ingresar a la red interna.</td>
+              </tr>
+              <tr>
+                <td>Restauración de Datos</td>
+                <td>Correctivo (C)</td>
+                <td>Reestablece la operación del sistema a un estado previo conocido y seguro a partir de respaldos.</td>
+              </tr>
+              <tr>
+                <td>Sistema de Alarmas de Intrusión</td>
+                <td>Detectivo (D)</td>
+                <td>Emite señales sonoras o silenciosas inmediatas ante la apertura no autorizada de accesos o presencia de humo.</td>
+              </tr>
+              <tr>
+                <td>Monitoreo Continuo de Red</td>
+                <td>Detectivo (D)</td>
+                <td>Analiza patrones de tráfico para identificar anomalías, picos atípicos o firmas de ataques en curso.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- =======================================================
+           DIVISIÓN III: INCIDENTES Y ARQUITECTURA INSTITUCIONAL
+           ======================================================= -->
+      <div id="div-3" class="division-banner">
+        <h2>División III: Análisis de Incidentes y Arquitectura Institucional</h2>
+        <span class="div-tag">Secciones 4 y 5</span>
+      </div>
+
+      <!-- SECCIÓN 4 -->
+      <article class="p2-panel">
+        <h3>4. Análisis de Incidentes de Seguridad: Ataque de Ransomware</h3>
+
+        <!-- APARTADO IMAGEN 4 (IZQUIERDA) -->
+        <div class="p2-aside-grid img-left">
+          <figure class="p2-img-box">
+            <img src="../Img/Controles4.jpg" alt="Contención y respuesta ante ataque de ransomware" />
+            <figcaption>Respuesta a Ransomware</figcaption>
+          </figure>
+
+          <div>
+            <p>
+              Un ataque de ransomware que logra cifrar los servidores centrales de una institución compromete de forma directa la disponibilidad de los datos operativos y sistemas de información, afectando de igual manera la confidencialidad en escenarios de doble extorsión donde los atacantes sustraen información sensible previa a su encriptación.
+            </p>
+            <h4>Flujo Secuencial de Contención y Respuesta</h4>
+          </div>
+        </div>
+
+        <div class="flow-steps">
+          <div class="flow-step">
+            <span class="step-kicker">FASE 1</span>
+            <p><strong>Capa Preventiva:</strong> Detención de vectores de entrada mediante segmentación de red, autenticación multifactor (MFA), parches al día y soluciones antivirus/EDR administradas.</p>
+          </div>
+          <div class="flow-step">
+            <span class="step-kicker">FASE 2</span>
+            <p><strong>Capa Detectiva:</strong> Identificación oportuna del incidente a través de monitoreo de comportamientos atípicos en servidores, alertas de IDS/IPS y revisión centralizada de registros de eventos.</p>
+          </div>
+          <div class="flow-step">
+            <span class="step-kicker">FASE 3</span>
+            <p><strong>Capa Correctiva:</strong> Aislamiento inmediato de los sistemas afectados, erradicación del malware, reconstrucción de servidores desde fuentes confiables y restauración de datos mediante respaldos inmutables.</p>
+          </div>
+        </div>
+
+        <h4>4.1 Estrategia de Respuesta e Intervención por Etapas</h4>
+        <div class="two-col">
+          <div class="soft-box">
+            <h4>Etapa Preventiva (Mitigación del Riesgo)</h4>
+            <ul class="p2-list">
+              <li>Despliegue de parches de seguridad en servidores y aplicaciones dentro de un plazo máximo de 48 horas tras su liberación.</li>
+              <li>Implementación de Autenticación Multifactor (MFA) obligatoria para todos los accesos remotos y cuentas con privilegios administrativos.</li>
+              <li>Segmentación estricta de la red mediante VLANs y microsegmentación para impedir la propagación lateral del código malicioso.</li>
+              <li>Capacitación continua en detección de ingeniería social y phishing dirigida al personal institucional.</li>
+            </ul>
+          </div>
+
+          <div class="soft-box">
+            <h4>Etapa Detectiva (Identificación Temprana)</h4>
+            <ul class="p2-list">
+              <li>Supervisión mediante EDR con capacidad de detectar modificaciones masivas de archivos y borrado de sombras de volumen (Volume Shadow Copies).</li>
+              <li>Configuración de alertas automáticas ante el cierre inesperado de servicios de seguridad o creación de cuentas de administrador locales.</li>
+              <li>Análisis comportamental del tráfico de red para identificar conexiones salientes hacia servidores de comando y control (C2).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="soft-box">
+          <h4>Etapa Correctiva (Recuperación y Resiliencia)</h4>
+          <ul class="p2-list">
+            <li><strong>Aislamiento Inmediato:</strong> Desconexión física y lógica de los segmentos de red afectados para contener la infección.</li>
+            <li><strong>Erradicación y Reconstrucción:</strong> Formateo e instalación limpia de servidores desde medios de instalación dorados (golden images) verificados.</li>
+            <li><strong>Restauración de Datos:</strong> Recuperación de bases de datos y archivos desde copias de seguridad inmutables y fuera de línea (offline/air-gapped).</li>
+          </ul>
+          <div class="alert-policy">
+            <strong>Recomendación Institucional:</strong> Bajo ninguna circunstancia se debe proceder al pago del rescate, dado que no garantiza la recuperación de los datos y financia actividades delictivas.
+          </div>
+        </div>
+
+        <h4>4.2 El Rol del Auditor de Sistemas Post-Incidente</h4>
+        <p>
+          Tras la contención de un incidente de seguridad, el auditor de sistemas interviene de forma totalmente independiente a las labores técnicas de mitigación. Su función principal consiste en realizar una evaluación retrospectiva documentada que abarque:
+        </p>
+        <ol class="p2-ol">
+          <li><strong>Reconstrucción de la Cronología del Ataque:</strong> Examen de bitácoras para determinar el punto de entrada original, el tiempo de permanencia del atacante (dwell time) y las vulnerabilidades explotadas.</li>
+          <li><strong>Evaluación de la Eficiencia de Controles:</strong> Identificación de los controles que fallaron o resultaron insuficientes durante el evento.</li>
+          <li><strong>Verificación del Cumplimiento Normativo:</strong> Comprobación de si las políticas institucionales vigentes eran adecuadas y si se aplicaron correctamente durante la crisis.</li>
+          <li><strong>Emisión de Recomendaciones y Seguimiento:</strong> Formulación de planes de acción priorizados y supervisión periódica de la implementación de mejoras estructurales en la infraestructura.</li>
+        </ol>
+      </article>
+
+      <!-- SECCIÓN 5 -->
+      <article class="p2-panel">
+        <h3>5. Diseño de Arquitecturas de Control Institucional</h3>
+        <p>
+          La implementación de la seguridad en entornos universitarios requiere un enfoque de defensa en profundidad, combinando salvaguardas físicas, lógicas, administrativas y correctivas adaptadas a cada infraestructura específica:
+        </p>
+
+        <h4>5.1 Arquitectura Institucional por Entorno Tecnológico</h4>
+        <div class="env-grid">
+          <div class="env-card">
+            <h4>Entorno A: Laboratorio de Informática Universitario</h4>
+            <ul class="p2-list">
+              <li><strong>Control Físico:</strong> Acceso por llaves o tarjetas registradas, vigilancia e inspección física.</li>
+              <li><strong>Control Lógico:</strong> Cuentas individuales, políticas GPO y congeladores de estado de disco.</li>
+              <li><strong>Control Administrativo:</strong> Reglamento oficial de uso publicado e inventarios actualizados.</li>
+              <li><strong>Control Correctivo:</strong> Imágenes de disco doradas para restauración rápida y registro de fallas.</li>
+            </ul>
+          </div>
+
+          <div class="env-card">
+            <h4>Entorno B: Plataforma de Educación Virtual (LMS)</h4>
+            <ul class="p2-list">
+              <li><strong>Control Físico:</strong> Centro de datos especializado con suministro redundante y seguridad biométrica.</li>
+              <li><strong>Control Lógico:</strong> Cifrado HTTPS/TLS, WAF, MFA para administradores y aislamiento de base de datos.</li>
+              <li><strong>Control Administrativo:</strong> Políticas de privacidad, gestión de roles de acceso y control de cambios.</li>
+              <li><strong>Control Correctivo:</strong> Respaldos automatizados inmutables y plan de conmutación por error (failover).</li>
+            </ul>
+          </div>
+
+          <div class="env-card">
+            <h4>Entorno C: Sistema de Biblioteca Digital</h4>
+            <ul class="p2-list">
+              <li><strong>Control Físico:</strong> Área de servidores restringida y monitoreo ambiental controlado.</li>
+              <li><strong>Control Lógico:</strong> Integración con SSO institucional, cifrado de repositorios y control de descargas.</li>
+              <li><strong>Control Administrativo:</strong> Normativas de derechos de autor, licencias al día y bajas de usuarios.</li>
+              <li><strong>Control Correctivo:</strong> Copias de seguridad de catálogos e índices y procedimientos de prueba de restauración.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h4>5.2 Indicadores Clave de Rendimiento (KPIs) para Auditoría</h4>
+        <p>
+          Para verificar que los controles diseñados operen de manera continua y no permanezcan únicamente como enunciados teóricos, la administración debe monitorear la siguiente matriz de métricas:
+        </p>
+        <div class="kpi-grid">
+          <div class="kpi-box">
+            <p><strong>1. Porcentaje de Equipos Actualizados:</strong> (Número de estaciones con parches al día / Total de equipos en inventario) × 100.</p>
+            <span class="kpi-meta">Meta: ≥ 95%</span>
+          </div>
+          <div class="kpi-box">
+            <p><strong>2. Tiempo Promedio de Respuesta a Incidentes (MTTR):</strong> Tiempo transcurrido entre la detección de una alerta y su contención definitiva.</p>
+            <span class="kpi-meta">Meta: &lt; 2 horas en alertas críticas</span>
+          </div>
+          <div class="kpi-box">
+            <p><strong>3. Tasa de Éxito en Pruebas de Restauración:</strong> (Pruebas de recuperación exitosas / Total de pruebas ejecutadas) × 100.</p>
+            <span class="kpi-meta">Meta: 100%</span>
+          </div>
+          <div class="kpi-box">
+            <p><strong>4. Disponibilidad de Servicios Críticos:</strong> Porcentaje de tiempo en que las plataformas virtuales permanecen operativas en un mes.</p>
+            <span class="kpi-meta">Meta: ≥ 99.5%</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- =======================================================
+           DIVISIÓN IV: FACTOR HUMANO, CONCLUSIONES Y RECOMENDACIONES
+           ======================================================= -->
+      <div id="div-4" class="division-banner">
+        <h2>División IV: Factor Humano, Conclusiones y Recomendaciones</h2>
+        <span class="div-tag">Secciones 6 y 7</span>
+      </div>
+
+      <!-- SECCIÓN 6 -->
+      <article class="p2-panel">
+        <h3>6. Debate Académico: El Factor Humano en la Auditoría de Sistemas</h3>
+
+        <!-- APARTADO IMAGEN 5 (DERECHA) -->
+        <div class="p2-aside-grid">
+          <div>
+            <p>
+              Existe un consenso claro dentro de la disciplina de la auditoría de sistemas respecto a la afirmación de que la seguridad informática no depende de manera exclusiva de la tecnología instalada, sino fundamentalmente del comportamiento y las decisiones de las personas que interactúan con ella.
+            </p>
+            <h4>6.1 Vulnerabilidades Basadas en el Comportamiento Humano</h4>
+            <p>
+              Incluso en organizaciones respaldadas por soluciones tecnológicas de última generación, la ausencia de una cultura de seguridad convierte al usuario en el eslabón más vulnerable de la cadena de protección:
+            </p>
+          </div>
+
+          <figure class="p2-img-box">
+            <img src="../Img/Controles5.jpg" alt="Factor humano y concientización en seguridad informática" />
+            <figcaption>Factor Humano</figcaption>
+          </figure>
+        </div>
+
+        <ul class="p2-list">
+          <li><strong>Ataques de Phishing e Ingeniería Social:</strong> Un usuario no capacitado puede entregar credenciales institucionales al ingresar sus datos en un formulario falso que haya eludido los filtros de correo.</li>
+          <li><strong>Gestión Deficiente de Credenciales:</strong> El uso de contraseñas débiles, su reutilización entre servicios personales y laborales, o la costumbre de compartirlas entre compañeros invalida la eficacia de las matrices de permisos lógicos.</li>
+          <li><strong>Uso Inadecuado de Dispositivos Removibles:</strong> La conexión de memorias USB de procedencia desconocida en equipos de la red interna elude las defensas perimetrales y puede ejecutar código malicioso de forma inmediata.</li>
+          <li><strong>Sesiones Abiertas en Entornos Compartidos:</strong> Dejar estaciones de trabajo desatendidas en laboratorios de informática permite que terceros manipulen información o suplanten identidades sin requerir habilidades técnicas avanzadas.</li>
+        </ul>
+
+        <h4>6.2 Modelo de Responsabilidad Compartida</h4>
+        <p>
+          La seguridad efectiva se alcanza únicamente cuando la tecnología, los procedimientos administrativos y la conducta humana operan de forma sincronizada. La institución tiene la responsabilidad ineludible de proporcionar las herramientas técnicas, establecer normativas claras y dictar programas continuos de capacitación. A su vez, cada individuo debe asumir la responsabilidad operativa de aplicar las buenas prácticas en su gestión cotidiana.
+        </p>
+      </article>
+
+      <!-- SECCIÓN 7 -->
+      <article class="p2-panel">
+        <h3>7. Conclusiones y Recomendaciones Estratégicas</h3>
+
+        <div class="p2-summary-box">
+          <h3>7.1 Conclusiones Generales</h3>
+          <ol class="p2-ol">
+            <li>La auditoría de sistemas constituye una disciplina imprescindible para validar la efectividad de las salvaguardas tecnológicas, garantizando que la información institucional conserve sus atributos de confidencialidad, integridad y disponibilidad.</li>
+            <li>La seguridad de la información exige un enfoque integral de defensa en profundidad, donde los controles físicos, lógicos y administrativos interactúan de forma preventiva, detectiva y correctiva.</li>
+            <li>El factor humano representa el componente más crítico en la gestión del riesgo tecnológico; la mejor tecnología resulta ineficaz si no se encuentra respaldada por usuarios concientizados y capacitados.</li>
+            <li>La respuesta ante incidentes graves, como los ataques de ransomware, debe priorizar la contención, la preservación de evidencias y la recuperación limpia mediante respaldos inmutables, rechazando sistemáticamente el pago de rescates.</li>
+          </ol>
+        </div>
+
+        <h4>7.2 Decálogo de Recomendaciones para el Entorno Académico</h4>
+        <ol class="p2-ol decalogo-grid">
+          <li><strong>Mantener Inventarios Consolidados:</strong> Registrar y actualizar de forma continua el catálogo de hardware, software, licencias y activos de datos institucionales.</li>
+          <li><strong>Establecer un Calendario Riguroso de Parches:</strong> Automatizar la aplicación de actualizaciones de seguridad en sistemas operativos y aplicaciones críticas.</li>
+          <li><strong>Implementar el Principio de Mínimo Privilegio:</strong> Restringir los derechos administrativos y exigir el uso de cuentas individuales e intransferibles.</li>
+          <li><strong>Reforzar la Autenticación:</strong> Generalizar el uso de autenticación multifactor (MFA) para todos los accesos a plataformas administrativas y académicas.</li>
+          <li><strong>Asegurar la Protección de Endpoints:</strong> Mantener soluciones antivirus y EDR activadas y centralizadas en la totalidad de los equipos institucionales.</li>
+          <li><strong>Garantizar la Inmutabilidad de las Copias de Seguridad:</strong> Ejecutar respaldos periódicos siguiendo la regla 3-2-1 (tres copias, dos medios distintos, una fuera de línea) y verificar su restauración.</li>
+          <li><strong>Ejecutar Mantenimiento Físico Preventivo:</strong> Supervisar periódicamente las condiciones de climatización, unidades UPS y sistemas contra incendios en laboratorios y salas de servidores.</li>
+          <li><strong>Institucionalizar Programas de Concientización:</strong> Desarrollar talleres obligatorios sobre phishing, gestión de contraseñas y uso aceptable de recursos tecnológicos.</li>
+          <li><strong>Formalizar el Plan de Respuesta a Incidentes:</strong> Establecer protocolos claros de aislamiento, comunicación y reporte ante la detección de anomalías o ataques.</li>
+          <li><strong>Someter la Infraestructura a Auditorías Periódicas:</strong> Documentar hallazgos, asignar responsables con fechas límite y auditar continuamente el cumplimiento del plan de mejora.</li>
+        </ol>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Portal Corporativo de Auditoría y Seguridad Informática &bull; Proyecto 02: Evaluación de Controles</p>
+    </div>
+  </footer>
+
+  <script src="../Js/Controles.js"></script>
+  <script src="../Js/menu-proyectos.js"></script>
+</body>
+</html>

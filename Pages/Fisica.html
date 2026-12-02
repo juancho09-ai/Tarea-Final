@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyecto 03 | Auditoría de la Seguridad Física y del Personal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../Css/Fisica.css" />
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR (CON ESPACIO PARA EL MENÚ DE 3 RAYAS EN JS) -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="../index.html" class="brand">
+        <div class="brand-mark">AS</div>
+        <div class="brand-text">
+          <span class="brand-title">CONSULTORÍA &amp; GOBERNANZA TI</span>
+          <span class="brand-sub">Portal de Proyectos Empresariales</span>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <!-- ENCABEZADO CON ESTILO DE TARJETA EJECUTIVA -->
+  <section class="p3-hero">
+    <div class="container">
+      <div class="p3-hero-top">
+        <a href="../index.html" class="p3-btn-ghost">&larr; Lobby Principal</a>
+        <span class="p3-pill-gold">PROYECTO 03 &bull; SEGURIDAD FÍSICA Y DEL PERSONAL</span>
+      </div>
+
+      <h1>Auditoría de la Seguridad Física y del Personal</h1>
+      <p class="p3-lead">
+        Evaluación sistemática de salvaguardas físicas, controles de acceso, señales de alerta del personal, segregación de funciones, técnicas de auditoría, listas de verificación y actividades prácticas.
+      </p>
+
+      <!-- FILTRO RÁPIDO DE BLOQUES -->
+      <div class="p3-filter-bar" role="tablist" aria-label="Filtrar secciones del informe">
+        <button type="button" class="p3-filter-btn active" data-filter="all">Todo el informe (1–15)</button>
+        <button type="button" class="p3-filter-btn" data-filter="fisica">Seguridad Física (1–3, 7–8, 11–12)</button>
+        <button type="button" class="p3-filter-btn" data-filter="personal">Personal y Controles (4–6, 9–10, 13)</button>
+        <button type="button" class="p3-filter-btn" data-filter="practica">Simulación y Debate (14–15)</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="p3-main">
+    <div class="container">
+
+      <!-- 1. ¿QUÉ ES LA AUDITORÍA DE SEGURIDAD FÍSICA Y DEL PERSONAL? [IMAGEN 1] -->
+      <article id="p3-s1" class="p3-card" data-category="fisica personal">
+        <div class="p3-card-head">
+          <span class="p3-num">01</span>
+          <h2>¿Qué es la Auditoría de Seguridad Física y del Personal?</h2>
+        </div>
+
+        <div class="p3-split-right">
+          <div>
+            <p>
+              La auditoría de seguridad física y del personal es un proceso sistemático e independiente que permite evaluar las medidas de protección utilizadas por una organización para resguardar sus instalaciones, equipos, información y recursos humanos.
+            </p>
+            <p>
+              Su objetivo es identificar posibles amenazas y vulnerabilidades relacionadas con robos, incendios, accesos no autorizados, sabotajes, negligencia o fraude. También permite comprobar que las políticas de seguridad, los controles de acceso y los procedimientos internos se estén cumpliendo correctamente.
+            </p>
+          </div>
+          <figure class="p3-img-frame">
+            <img src="../Img/Fisica1.jpg" alt="Auditoría de seguridad física e instalaciones" />
+            <figcaption>Seguridad Física</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- 2. IMPORTANCIA DE LA SEGURIDAD FÍSICA EN UNA ORGANIZACIÓN -->
+      <article id="p3-s2" class="p3-card" data-category="fisica">
+        <div class="p3-card-head">
+          <span class="p3-num">02</span>
+          <h2>Importancia de la Seguridad Física en una Organización</h2>
+        </div>
+        <p>
+          La seguridad física es fundamental para garantizar la protección de los recursos tecnológicos y humanos de una organización. Su importancia se puede resumir en los siguientes aspectos:
+        </p>
+        <div class="p3-grid-2">
+          <div class="p3-subbox">
+            <strong>Protección de activos críticos:</strong>
+            <p>Resguarda servidores, computadoras, cableado, archivos físicos y dispositivos de almacenamiento.</p>
+          </div>
+          <div class="p3-subbox">
+            <strong>Continuidad del negocio:</strong>
+            <p>Ayuda a prevenir interrupciones ocasionadas por incendios, inundaciones, fallos eléctricos o accesos no autorizados.</p>
+          </div>
+          <div class="p3-subbox">
+            <strong>Seguridad de los sistemas:</strong>
+            <p>Evita que personas sin autorización tengan acceso directo a equipos o conexiones de red.</p>
+          </div>
+          <div class="p3-subbox">
+            <strong>Cumplimiento normativo:</strong>
+            <p>Contribuye al cumplimiento de estándares de seguridad y protege la confianza de clientes, estudiantes y colaboradores.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. OBJETIVOS DE LA AUDITORÍA FÍSICA -->
+      <article id="p3-s3" class="p3-card" data-category="fisica">
+        <div class="p3-card-head">
+          <span class="p3-num">03</span>
+          <h2>Objetivos de la Auditoría Física</h2>
+        </div>
+        <p>Entre los principales objetivos de una auditoría de seguridad física se encuentran:</p>
+        <ol class="p3-ol">
+          <li>Verificar que el acceso a áreas críticas esté limitado exclusivamente al personal autorizado.</li>
+          <li>Evaluar el funcionamiento de los controles ambientales y de emergencia, como extintores, detectores de humo y sistemas de alimentación eléctrica.</li>
+          <li>Comprobar el estado físico, inventario y protección de los equipos informáticos.</li>
+          <li>Identificar vulnerabilidades estructurales, como puertas sin seguridad, puntos ciegos o cables expuestos.</li>
+          <li>Verificar que las políticas de seguridad establecidas coincidan con las prácticas realizadas diariamente.</li>
+        </ol>
+      </article>
+
+      <!-- 4. SEÑALES DE ALERTA RELACIONADAS CON LA SEGURIDAD DEL PERSONAL [IMAGEN 2] -->
+      <article id="p3-s4" class="p3-card" data-category="personal">
+        <div class="p3-card-head">
+          <span class="p3-num">04</span>
+          <h2>Señales de Alerta Relacionadas con la Seguridad del Personal</h2>
+        </div>
+
+        <div class="p3-split-left">
+          <figure class="p3-img-frame">
+            <img src="../Img/Fisica2.jpg" alt="Señales de alerta en la seguridad del personal" />
+            <figcaption>Seguridad del Personal</figcaption>
+          </figure>
+          <div>
+            <p>Existen ciertos comportamientos y situaciones que pueden representar riesgos para la seguridad de una organización:</p>
+            <ul class="p3-list">
+              <li><strong>Conflictos laborales:</strong> Disputas frecuentes, inconformidad o resentimiento hacia compañeros y superiores.</li>
+              <li><strong>Accesos inusuales:</strong> Ingresar a instalaciones fuera del horario establecido o intentar acceder a áreas que no corresponden a sus funciones.</li>
+              <li><strong>Resistencia a los controles:</strong> Negarse constantemente a tomar vacaciones, permitir revisiones o compartir temporalmente sus responsabilidades.</li>
+              <li><strong>Manejo inadecuado de información:</strong> Descargar archivos sin autorización, utilizar dispositivos externos no permitidos o compartir documentos confidenciales.</li>
+              <li><strong>Cambios financieros sospechosos:</strong> Situaciones económicas o gastos inesperados que puedan representar factores de riesgo y requieran una evaluación objetiva.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 Y 6. SEGREGACIÓN DE FUNCIONES Y CAPACITACIÓN -->
+      <div class="p3-grid-2-main">
+        <article id="p3-s5" class="p3-card" data-category="personal">
+          <div class="p3-card-head">
+            <span class="p3-num">05</span>
+            <h2>Segregación de Funciones</h2>
+          </div>
+          <p>
+            La segregación de funciones es un principio de control interno que consiste en distribuir las tareas y responsabilidades importantes entre diferentes personas o departamentos.
+          </p>
+          <p>
+            Su finalidad es evitar que un solo individuo tenga el control absoluto de un procedimiento. Por ejemplo, una persona puede solicitar una operación, otra aprobarla y una tercera ejecutarla o supervisarla.
+          </p>
+          <p class="p3-note">
+            Esta práctica reduce las posibilidades de fraude, errores y abuso de privilegios dentro de una organización.
+          </p>
+        </article>
+
+        <article id="p3-s6" class="p3-card" data-category="personal">
+          <div class="p3-card-head">
+            <span class="p3-num">06</span>
+            <h2>Importancia de la Capacitación en Seguridad Informática</h2>
+          </div>
+          <p>
+            El personal representa uno de los elementos más importantes dentro de la seguridad informática. Muchas amenazas comienzan por errores humanos, falta de conocimiento o descuidos durante el manejo de información.
+          </p>
+          <p>
+            Por esta razón, es importante realizar capacitaciones constantes que permitan reconocer amenazas como el phishing y la ingeniería social.
+          </p>
+          <p class="p3-note">
+            También se deben enseñar buenas prácticas, como utilizar contraseñas seguras, bloquear las sesiones al abandonar los equipos y reportar cualquier incidente sospechoso.
+          </p>
+        </article>
+      </div>
+
+      <!-- 7. TÉCNICAS DE AUDITORÍA PARA EVALUAR LA SEGURIDAD FÍSICA [IMAGEN 3] -->
+      <article id="p3-s7" class="p3-card" data-category="fisica">
+        <div class="p3-card-head">
+          <span class="p3-num">07</span>
+          <h2>Técnicas de Auditoría para Evaluar la Seguridad Física</h2>
+        </div>
+
+        <div class="p3-split-right">
+          <div>
+            <p>Los auditores utilizan diferentes técnicas para comprobar si las medidas de seguridad funcionan correctamente:</p>
+            <ul class="p3-list">
+              <li><strong>Inspección física y observación directa:</strong> Consiste en recorrer las instalaciones para revisar cerraduras, cámaras, extintores, cableado y condiciones generales.</li>
+              <li><strong>Revisión documental:</strong> Permite analizar registros de acceso, inventarios, políticas de seguridad y documentos de mantenimiento.</li>
+              <li><strong>Entrevistas:</strong> Consiste en conversar con empleados, técnicos y responsables para conocer cómo se aplican los procedimientos.</li>
+              <li><strong>Pruebas de cumplimiento:</strong> Permiten comprobar si los controles funcionan mediante la simulación o seguimiento de procedimientos específicos.</li>
+            </ul>
+          </div>
+          <figure class="p3-img-frame">
+            <img src="../Img/Fisica3.jpg" alt="Técnicas de auditoría física e inspección" />
+            <figcaption>Técnicas de Auditoría</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- 8, 9 Y 10. CHECKLISTS, ENTREVISTAS Y MÍNIMO PRIVILEGIO -->
+      <div class="p3-grid-3">
+        <article id="p3-s8" class="p3-card" data-category="fisica">
+          <div class="p3-card-head">
+            <span class="p3-num">08</span>
+            <h2>Listas de Verificación (Checklists)</h2>
+          </div>
+          <p>
+            Las listas de verificación son herramientas utilizadas durante las auditorías para organizar los aspectos que deben revisarse dentro de una instalación.
+          </p>
+          <p>
+            Permiten estandarizar las inspecciones, evitar que se omitan controles importantes, facilitar la recolección de evidencias y comparar los resultados obtenidos en diferentes áreas o periodos.
+          </p>
+        </article>
+
+        <article id="p3-s9" class="p3-card" data-category="personal">
+          <div class="p3-card-head">
+            <span class="p3-num">09</span>
+            <h2>Objetivo de las Entrevistas Durante una Auditoría</h2>
+          </div>
+          <p>
+            Las entrevistas permiten obtener información directamente del personal de una organización para conocer cómo se desarrollan realmente los procedimientos de seguridad.
+          </p>
+          <p>
+            También ayudan a identificar problemas de capacitación, dificultades operativas y posibles incumplimientos de las normas establecidas. Su finalidad es complementar la información obtenida mediante documentos e inspecciones, manteniendo siempre una actitud objetiva.
+          </p>
+        </article>
+
+        <article id="p3-s10" class="p3-card" data-category="personal">
+          <div class="p3-card-head">
+            <span class="p3-num">10</span>
+            <h2>Principio de Mínimo Privilegio</h2>
+          </div>
+          <p>
+            El principio de mínimo privilegio establece que cada usuario debe contar únicamente con los permisos y accesos necesarios para realizar sus funciones.
+          </p>
+          <p>
+            Esto significa que ningún empleado debe tener acceso a información, sistemas o recursos que no necesite para desarrollar sus actividades. Su aplicación permite reducir los riesgos de accesos indebidos, filtraciones de información y daños ocasionados por errores humanos.
+          </p>
+        </article>
+      </div>
+
+      <!-- SEPARADOR ACTIVIDADES PRÁCTICAS -->
+      <div class="p3-divider">
+        <span>ACTIVIDADES PRÁCTICAS</span>
+      </div>
+
+      <!-- 11. INSPECCIÓN DE SEGURIDAD FÍSICA [IMAGEN 4] -->
+      <article id="p3-s11" class="p3-card" data-category="fisica practica">
+        <div class="p3-card-head">
+          <span class="p3-num">11</span>
+          <h2>Inspección de Seguridad Física</h2>
+        </div>
+
+        <div class="p3-split-left">
+          <figure class="p3-img-frame">
+            <img src="../Img/Fisica4.jpg" alt="Inspección física de laboratorio y equipos" />
+            <figcaption>Inspección Física</figcaption>
+          </figure>
+          <div>
+            <p>
+              La inspección de seguridad física permite identificar las condiciones de protección de un laboratorio, oficina o centro tecnológico. Durante esta actividad se pueden identificar los siguientes controles, riesgos y recomendaciones:
+            </p>
+          </div>
+        </div>
+
+        <div class="p3-grid-3">
+          <div class="p3-subbox">
+            <strong>Controles de seguridad existentes:</strong>
+            <ul class="p3-list">
+              <li>Cerraduras y controles de ingreso en las puertas principales.</li>
+              <li>Extintores portátiles instalados y con inspecciones vigentes.</li>
+              <li>Sistemas de alimentación ininterrumpida (UPS).</li>
+              <li>Cámaras de circuito cerrado de televisión (CCTV).</li>
+              <li>Inventarios de hardware con códigos de identificación institucional.</li>
+            </ul>
+          </div>
+
+          <div class="p3-subbox">
+            <strong>Riesgos identificados:</strong>
+            <ul class="p3-list">
+              <li>Puertas secundarias o ventanas sin mecanismos adecuados de seguridad.</li>
+              <li>Cableado eléctrico y de red sin canalización apropiada.</li>
+              <li>Acumulación de cajas, materiales inflamables o equipos en desuso.</li>
+              <li>Equipos encendidos sin supervisión y sin bloqueo automático de sesión.</li>
+              <li>Ventilación inadecuada o temperaturas irregulares en las áreas de equipos.</li>
+            </ul>
+          </div>
+
+          <div class="p3-subbox">
+            <strong>Recomendaciones de mejora:</strong>
+            <ul class="p3-list">
+              <li>Estandarizar los controles de acceso y mantener registros de visitantes.</li>
+              <li>Organizar y canalizar correctamente el cableado.</li>
+              <li>Implementar rutinas de limpieza y mantenimiento.</li>
+              <li>Activar el bloqueo automático de pantalla.</li>
+              <li>Mantener despejadas las rutas de evacuación.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- 12. LISTA DE VERIFICACIÓN PARA UN LABORATORIO DE INFORMÁTICA -->
+      <article id="p3-s12" class="p3-card" data-category="fisica practica">
+        <div class="p3-card-head">
+          <span class="p3-num">12</span>
+          <h2>Lista de Verificación para un Laboratorio de Informática</h2>
+        </div>
+        <p>
+          Una auditoría física en un laboratorio de informática debe considerar diferentes aspectos relacionados con la protección de las instalaciones y los equipos.
+        </p>
+
+        <div class="p3-grid-3">
+          <div class="p3-subbox">
+            <strong>Control de acceso</strong>
+            <ul class="p3-list">
+              <li>Acceso limitado a estudiantes, docentes y técnicos autorizados.</li>
+              <li>Registro de entradas y salidas.</li>
+              <li>Puertas en buen estado y con mecanismos de cierre seguro.</li>
+            </ul>
+          </div>
+
+          <div class="p3-subbox">
+            <strong>Vigilancia</strong>
+            <ul class="p3-list">
+              <li>Cámaras funcionales en accesos y pasillos.</li>
+              <li>Grabaciones almacenadas de forma segura.</li>
+            </ul>
+          </div>
+
+          <div class="p3-subbox">
+            <strong>Protección contra incendios</strong>
+            <ul class="p3-list">
+              <li>Extintores adecuados, accesibles y vigentes.</li>
+              <li>Detectores de humo y alarmas funcionales.</li>
+              <li>Restricción de alimentos y bebidas cerca de equipos eléctricos.</li>
+            </ul>
+          </div>
+
+          <div class="p3-subbox">
+            <strong>Energía eléctrica</strong>
+            <ul class="p3-list">
+              <li>Tomas polarizadas y breakers identificados.</li>
+              <li>UPS y protectores contra picos eléctricos en buen estado.</li>
+              <li>Cables organizados y protegidos contra golpes o humedad.</li>
+            </ul>
+          </div>
+
+          <div class="p3-subbox">
+            <strong>Equipos informáticos</strong>
+            <ul class="p3-list">
+              <li>Equipos asegurados físicamente cuando sea necesario.</li>
+              <li>Puertos USB restringidos o monitoreados según las políticas.</li>
+              <li>Limpieza adecuada y ventilación libre de polvo.</li>
+            </ul>
+          </div>
+
+          <div class="p3-subbox">
+            <strong>Señalización</strong>
+            <ul class="p3-list">
+              <li>Rutas de evacuación y salidas de emergencia visibles.</li>
+              <li>Señales de riesgo eléctrico y normas de seguridad claramente identificadas.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- 13. ANÁLISIS DE CASO: CONTRASEÑAS COMPARTIDAS EN SISTEMAS FINANCIEROS [IMAGEN 5] -->
+      <article id="p3-s13" class="p3-card" data-category="personal practica">
+        <div class="p3-card-head">
+          <span class="p3-num">13</span>
+          <h2>Análisis de Caso: Contraseñas Compartidas en Sistemas Financieros</h2>
+        </div>
+
+        <div class="p3-split-right">
+          <div>
+            <p>
+              Compartir contraseñas entre varios empleados representa un riesgo importante para la seguridad de los sistemas financieros, ya que dificulta identificar quién realizó una operación y aumenta las posibilidades de accesos no autorizados.
+            </p>
+            <p>
+              <strong>Hallazgos que registraría el auditor:</strong> El auditor identificaría que varios empleados utilizan las mismas credenciales para acceder a aplicaciones financieras, lo que impide reconocer individualmente las actividades realizadas y dificulta la revisión de los registros del sistema. También documentaría las evidencias, las causas del problema y sus posibles consecuencias para la organización.
+            </p>
+          </div>
+          <figure class="p3-img-frame">
+            <img src="../Img/Fisica5.jpg" alt="Riesgos de contraseñas compartidas en sistemas financieros" />
+            <figcaption>Caso Credenciales</figcaption>
+          </figure>
+        </div>
+
+        <div class="p3-grid-3">
+          <div class="p3-subbox">
+            <strong>Principales riesgos:</strong>
+            <ul class="p3-list">
+              <li><strong>Pérdida de trazabilidad:</strong> No es posible identificar con certeza qué empleado realizó una transacción.</li>
+              <li><strong>Exposición de credenciales:</strong> Aumenta la posibilidad de filtraciones y uso indebido de contraseñas.</li>
+              <li><strong>Accesos no autorizados:</strong> Los antiguos empleados podrían conservar acceso si las credenciales compartidas no se modifican.</li>
+              <li><strong>Incumplimiento de controles:</strong> Se debilita la gestión de identidades y los procesos de auditoría.</li>
+            </ul>
+          </div>
+
+          <div class="p3-subbox">
+            <strong>Recomendaciones:</strong>
+            <ol class="p3-ol">
+              <li>Eliminar el uso de cuentas y contraseñas compartidas.</li>
+              <li>Asignar credenciales individuales a cada empleado.</li>
+              <li>Implementar autenticación multifactor (MFA).</li>
+              <li>Cambiar las contraseñas compartidas anteriormente.</li>
+              <li>Revisar los registros históricos para detectar actividades sospechosas.</li>
+            </ol>
+          </div>
+
+          <div class="p3-subbox">
+            <strong>Controles preventivos:</strong>
+            <ul class="p3-list">
+              <li>Establecer políticas de contraseñas seguras.</li>
+              <li>Implementar sistemas de gestión de identidades y accesos (IAM).</li>
+              <li>Formalizar los procesos de asignación y eliminación de permisos.</li>
+              <li>Revisar periódicamente los privilegios de cada usuario.</li>
+              <li>Capacitar al personal sobre la responsabilidad individual de sus credenciales.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- 14. GUÍA PARA UNA AUDITORÍA SIMULADA -->
+      <article id="p3-s14" class="p3-card" data-category="practica">
+        <div class="p3-card-head">
+          <span class="p3-num">14</span>
+          <h2>Guía para una Auditoría Simulada</h2>
+        </div>
+        <p>
+          Una auditoría simulada permite poner en práctica los conocimientos adquiridos mediante la evaluación de una dependencia universitaria. Para desarrollarla se deben considerar los siguientes pasos:
+        </p>
+
+        <ol class="p3-ol">
+          <li>
+            <strong>Selección de la dependencia universitaria:</strong> Elegir un espacio específico, como un laboratorio de informática, biblioteca, registro académico o secretaría.
+          </li>
+          <li>
+            <strong>Planificación de la auditoría:</strong> Definir los objetivos, las áreas que serán evaluadas y los controles que se revisarán. También se deben distribuir las responsabilidades entre los integrantes del equipo.
+          </li>
+          <li>
+            <strong>Entrevistas al personal:</strong> Realizar preguntas relacionadas con los procedimientos de seguridad, el control de acceso y la respuesta ante emergencias. Algunas preguntas recomendadas son:
+            <ul class="p3-list">
+              <li>¿Cuál es el procedimiento para ingresar o permitir visitas en esta área?</li>
+              <li>¿Qué ocurre ante un corte de energía o una falla de red?</li>
+              <li>¿Cómo se reportan los equipos dañados o los accesos indebidos?</li>
+              <li>¿Qué dificultades existen para cumplir las normas de seguridad actuales?</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Aplicación de la lista de verificación:</strong> Utilizar una lista de control para evaluar las condiciones de seguridad física de la dependencia seleccionada.
+          </li>
+          <li>
+            <strong>Elaboración del informe final:</strong> Presentar los resultados mediante un informe que incluya el resumen ejecutivo, alcance, metodología, hallazgos, niveles de riesgo, recomendaciones y conclusiones.
+          </li>
+        </ol>
+      </article>
+
+      <!-- 15. DEBATE ACADÉMICO: ERROR HUMANO VS. FALLA TECNOLÓGICA [IMAGEN 6] -->
+      <article id="p3-s15" class="p3-card" data-category="practica personal">
+        <div class="p3-card-head">
+          <span class="p3-num">15</span>
+          <h2>Debate Académico: Error Humano vs. Falla Tecnológica</h2>
+        </div>
+
+        <div class="p3-split-left">
+          <figure class="p3-img-frame">
+            <img src="../Img/Fisica6.jpg" alt="Debate entre error humano y falla tecnológica" />
+            <figcaption>Error Humano vs. Tecnología</figcaption>
+          </figure>
+          <div>
+            <p>
+              La seguridad informática depende tanto de la tecnología como del comportamiento de las personas. Sin embargo, muchos incidentes comienzan o se agravan debido a errores humanos, como la falta de capacitación, el descuido o el incumplimiento de los procedimientos establecidos.
+            </p>
+            <p>
+              <strong>Argumentos a favor del factor humano:</strong> En universidades y empresas es común encontrar sistemas que cuentan con filtros de correo y controles de acceso, pero algunos usuarios pueden abrir enlaces fraudulentos, reutilizar contraseñas, dejar sesiones abiertas o conectar dispositivos desconocidos. Además, la presión laboral y la falta de conocimiento sobre cómo responder ante una alerta pueden convertir un problema pequeño en un incidente de mayor gravedad.
+            </p>
+            <p>
+              <strong>Importancia de la tecnología:</strong> Aunque el factor humano tiene una gran influencia, la tecnología también desempeña un papel fundamental. Los sistemas mal configurados, los programas desactualizados y la falta de mecanismos como la autenticación multifactor pueden facilitar los ataques informáticos.
+            </p>
+          </div>
+        </div>
+
+        <div class="p3-conclusion-box">
+          <strong>Conclusión del debate:</strong> La seguridad informática no depende exclusivamente de las personas ni de la tecnología. Ambas deben trabajar en conjunto mediante controles técnicos adecuados, procedimientos claros y capacitaciones constantes para reducir los riesgos y proteger la información de una organización.
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Portal Corporativo de Auditoría y Seguridad Informática &bull; Proyecto 03: Seguridad Física y del Personal</p>
+    </div>
+  </footer>
+
+  <script src="../Js/menu-proyectos.js"></script>
+  <script src="../Js/Fisica.js"></script>
+</body>
+</html>

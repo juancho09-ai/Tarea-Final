@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyecto 01 | Auditoría de Sistemas Informáticos | Portal Corporativo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../Css/Auditoria.css" />
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN CORPORATIVA -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="../index.html" class="brand" style="text-decoration: none;">
+        <div class="brand-mark">ISAE</div>
+        <div class="brand-text">
+          <span class="brand-title">AUDITORIA DE SISTEMAS</span>
+          <span class="brand-sub">Proyecto 01</span>
+        </div>
+      </a>
+
+      <nav class="nav-tabs" aria-label="Navegación principal">
+        <a href="../index.html" class="nav-btn" style="text-decoration: none; display: inline-flex; align-items: center;">&larr; Volver al Lobby</a>
+        <button class="nav-btn active" type="button">01. Auditoría de Sistemas</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- VISTA: AUDITORÍA DE SISTEMAS INFORMÁTICOS -->
+  <main class="view active">
+    <section class="doc-header">
+      <div class="container">
+        <a href="../index.html" class="btn-back" style="display: inline-block; text-decoration: none;">&larr; Volver al Lobby Principal</a>
+        <div class="doc-meta">
+          <span class="badge-gold">PROYECTO 01 &bull; INFORME TÉCNICO Y PRÁCTICO</span>
+        </div>
+        <h1>Auditoría de Sistemas Informáticos</h1>
+        <p class="doc-subtitle">
+          Evaluación integral de infraestructura tecnológica, principios de seguridad de la información, análisis de riesgos computacionales, diagnóstico práctico y normativas de control.
+        </p>
+
+        <!-- ÍNDICE DE NAVEGACIÓN INTERNA -->
+        <div class="toc-bar">
+          <a href="#sec-1">1. Definición</a>
+          <a href="#sec-2">2. Tríada CIA</a>
+          <a href="#sec-3">3. 5 Riesgos</a>
+          <a href="#sec-4">4. Admin vs Auditor</a>
+          <a href="#sec-5">5. Capacitación</a>
+          <a href="#sec-6">6. Lab. Práctico</a>
+          <a href="#sec-7">7. Controles</a>
+          <a href="#sec-8">8. Caso Bangladesh</a>
+          <a href="#sec-9">9. Política Contraseñas</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container doc-body">
+
+      <!-- SECCIÓN 1: ¿QUÉ ES LA AUDITORÍA? [IMAGEN: ARRIBA IZQUIERDA] -->
+      <article id="sec-1" class="content-card">
+        <div class="section-label">FUNDAMENTOS TEÓRICOS</div>
+        <h2>1. ¿Qué es la Auditoría de Sistemas?</h2>
+
+        <div class="media-split media-left">
+          <figure class="image-slot">
+            <img src="../Img/Auditoria1.jpg" alt="Auditoría de sistemas e infraestructura tecnológica" />
+          </figure>
+
+          <div class="text-block">
+            <p>
+              La auditoría de sistemas es un proceso de evaluación, análisis y revisión de los recursos tecnológicos, sistemas informáticos, programas, equipos, redes y procedimientos utilizados por una organización. Su principal finalidad es comprobar que todos estos elementos funcionen correctamente, que la información se encuentre protegida y que se cumplan las normas, políticas y controles de seguridad establecidos.
+            </p>
+            <p>
+              Este proceso permite conocer el estado real de la infraestructura tecnológica de una empresa, identificando posibles errores, vulnerabilidades, deficiencias y riesgos que puedan comprometer la seguridad de los datos o interrumpir las actividades de la organización.
+            </p>
+            <p>
+              Además, la auditoría no se limita únicamente a revisar computadoras o programas. También analiza cómo las personas utilizan los sistemas, quiénes tienen acceso a la información, cómo se realizan las copias de seguridad y qué procedimientos existen para responder ante incidentes tecnológicos.
+            </p>
+          </div>
+        </div>
+
+        <div class="highlight-box">
+          <h3>Principales objetivos de una auditoría de sistemas:</h3>
+          <ul class="styled-list">
+            <li><strong>Evaluar la seguridad:</strong> comprobar que los sistemas cuenten con mecanismos adecuados para proteger la información.</li>
+            <li><strong>Identificar vulnerabilidades:</strong> detectar fallas que puedan ser aprovechadas por personas malintencionadas.</li>
+            <li><strong>Verificar el cumplimiento:</strong> comprobar que se respeten las políticas internas y las normas aplicables.</li>
+            <li><strong>Optimizar los recursos:</strong> determinar si los equipos y programas están siendo utilizados correctamente.</li>
+            <li><strong>Prevenir incidentes:</strong> establecer medidas que reduzcan la posibilidad de pérdidas de información, ataques informáticos o fallas técnicas.</li>
+          </ul>
+          <p class="closing-note">
+            En conclusión, la auditoría de sistemas es una herramienta fundamental para cualquier organización que dependa de la tecnología, ya que permite mejorar sus procesos, fortalecer la seguridad informática y garantizar un funcionamiento más confiable de sus recursos tecnológicos.
+          </p>
+        </div>
+      </article>
+
+      <!-- SECCIÓN 2: TRÍADA CIA [IMAGEN: ARRIBA DERECHA] -->
+      <article id="sec-2" class="content-card">
+        <div class="section-label">SEGURIDAD DE LA INFORMACIÓN</div>
+        <h2>2. Principios de confidencialidad, integridad y disponibilidad</h2>
+
+        <div class="media-split media-right">
+          <div class="text-block">
+            <p>
+              Los principios de confidencialidad, integridad y disponibilidad, conocidos como la <strong>tríada CIA</strong> por sus siglas en inglés, representan los tres pilares fundamentales de la seguridad de la información.
+            </p>
+            <p>
+              Su propósito es garantizar que los datos de una organización estén protegidos, sean confiables y permanezcan accesibles para las personas autorizadas. Estos principios trabajan en conjunto, ya que una falla en cualquiera de ellos puede comprometer la seguridad de toda una institución.
+            </p>
+          </div>
+
+          <figure class="image-slot">
+            <img src="../Img/Auditoria2.jpeg" alt="Tríada CIA: Confidencialidad, Integridad y Disponibilidad" />
+          </figure>
+        </div>
+
+        <div class="grid-3">
+          <div class="pillar-card">
+            <span class="pillar-tag">C &bull; CONFIDENCIALIDAD</span>
+            <h3>Confidencialidad</h3>
+            <p>Consiste en garantizar que únicamente las personas autorizadas puedan acceder a determinada información. Para conseguirlo, se utilizan mecanismos como contraseñas, permisos de usuario, cifrado de datos y autenticación de dos factores.</p>
+            <div class="example-callout">
+              <strong>Ejemplo:</strong> en una empresa, solamente el personal autorizado de recursos humanos debe poder consultar expedientes privados.
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <span class="pillar-tag">I &bull; INTEGRIDAD</span>
+            <h3>Integridad</h3>
+            <p>Busca asegurar que la información se mantenga correcta, completa y sin modificaciones realizadas sin autorización. Es importante para evitar alteraciones o eliminaciones indebidas.</p>
+            <div class="example-callout">
+              <strong>Ejemplo:</strong> impedir que una persona sin permisos modifique registros de calificaciones o datos financieros.
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <span class="pillar-tag">A &bull; DISPONIBILIDAD</span>
+            <h3>Disponibilidad</h3>
+            <p>Consiste en garantizar que los sistemas, servicios y datos estén accesibles cuando los usuarios autorizados los necesiten. Se realizan mantenimientos y respaldos.</p>
+            <div class="example-callout">
+              <strong>Ejemplo:</strong> mantener servidores funcionando correctamente para que los estudiantes consulten calificaciones.
+            </div>
+          </div>
+        </div>
+
+        <div class="highlight-box">
+          <h3>Importancia de estos tres principios</h3>
+          <p>Cuando una organización aplica correctamente estos principios, establece mayor protección sobre sus recursos tecnológicos, evitando accesos indebidos y garantizando continuidad.</p>
+        </div>
+      </article>
+
+      <!-- SECCIÓN 3: CINCO RIESGOS -->
+      <article id="sec-3" class="content-card">
+        <div class="section-label">ANÁLISIS DE AMENAZAS</div>
+        <h2>3. Cinco riesgos presentes en un ambiente computacional</h2>
+        <p>Un ambiente computacional está compuesto por computadoras, servidores, redes, programas y personas. Dentro de este entorno se pueden presentar diferentes riesgos tecnológicos:</p>
+
+        <div class="risks-stack">
+          <div class="risk-item">
+            <div class="risk-num">01</div>
+            <div class="risk-body">
+              <h3>Virus y programas maliciosos (malware)</h3>
+              <p>Programas diseñados para afectar equipos, robar información o dañar archivos (virus, troyanos, ransomware).</p>
+              <p class="consequence"><strong>Consecuencia:</strong> pérdida de información y daños en sistemas.</p>
+            </div>
+          </div>
+
+          <div class="risk-item">
+            <div class="risk-num">02</div>
+            <div class="risk-body">
+              <h3>Acceso no autorizado</h3>
+              <p>Ocurre cuando una persona ingresa a un equipo o cuenta sin permisos mediante contraseñas débiles o vulnerabilidades.</p>
+              <p class="consequence"><strong>Consecuencia:</strong> robo o modificación de información confidencial.</p>
+            </div>
+          </div>
+
+          <div class="risk-item">
+            <div class="risk-num">03</div>
+            <div class="risk-body">
+              <h3>Pérdida de información</h3>
+              <p>Provocada por daños en discos duros, errores humanos, eliminación accidental o ataques informáticos.</p>
+              <p class="consequence"><strong>Consecuencia:</strong> pérdida de documentos importantes e interrupción de actividades.</p>
+            </div>
+          </div>
+
+          <div class="risk-item">
+            <div class="risk-num">04</div>
+            <div class="risk-body">
+              <h3>Fallos eléctricos</h3>
+              <p>Apagones y variaciones de voltaje que dañan componentes internos de las computadoras.</p>
+              <p class="consequence"><strong>Consecuencia:</strong> daños físicos y pérdida de información no guardada.</p>
+            </div>
+          </div>
+
+          <div class="risk-item">
+            <div class="risk-num">05</div>
+            <div class="risk-body">
+              <h3>Robo o filtración de datos</h3>
+              <p>Sucede cuando información privada es obtenida o compartida por personas sin autorización.</p>
+              <p class="consequence"><strong>Consecuencia:</strong> pérdida de privacidad y daños a la reputación.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="highlight-box">
+          <h3>¿Cómo se pueden prevenir estos riesgos?</h3>
+          <p>Implementar antivirus actualizados, contraseñas seguras, copias de seguridad periódicas y capacitación constante al personal.</p>
+        </div>
+      </article>
+
+      <!-- SECCIÓN 4: ADMIN VS AUDITOR [IMAGEN: CENTRO IZQUIERDA] -->
+      <article id="sec-4" class="content-card">
+        <div class="section-label">ROLES Y RESPONSABILIDADES</div>
+        <h2>4. Diferencia entre un administrador de sistemas y un auditor</h2>
+
+        <div class="media-split media-left">
+          <figure class="image-slot">
+            <img src="../Img/Auditoria3.png" alt="Comparativa entre Administrador y Auditor" />
+          </figure>
+
+          <div class="text-block">
+            <p>
+              Aunque ambos profesionales trabajan con recursos tecnológicos, sus funciones son distintas. El administrador gestiona y mantiene la infraestructura, mientras que el auditor evalúa y comprueba que los sistemas cumplan con los controles establecidos de forma objetiva.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="role-card">
+            <h3>Administrador de sistemas</h3>
+            <p>Mantiene operativos los recursos tecnológicos, servidores, redes y usuarios.</p>
+            <ul class="styled-list">
+              <li>Configura sistemas operativos.</li>
+              <li>Administra cuentas y permisos.</li>
+              <li>Realiza mantenimiento y respaldos.</li>
+              <li>Resuelve problemas técnicos.</li>
+            </ul>
+          </div>
+
+          <div class="role-card">
+            <h3>Auditor de sistemas</h3>
+            <p>Revisa, analiza y evalúa que los controles y políticas de seguridad se cumplan.</p>
+            <ul class="styled-list">
+              <li>Evalúa controles de seguridad.</li>
+              <li>Identifica vulnerabilidades y riesgos.</li>
+              <li>Revisa permisos de usuarios.</li>
+              <li>Elabora informes de hallazgos.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>Comparación rápida</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Administrador de sistemas</th>
+                <th>Auditor de sistemas</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Gestiona los recursos tecnológicos.</td><td>Evalúa los recursos tecnológicos.</td></tr>
+              <tr><td>Instala y configura programas.</td><td>Comprueba que los programas sean seguros.</td></tr>
+              <tr><td>Soluciona problemas técnicos.</td><td>Identifica deficiencias y riesgos.</td></tr>
+              <tr><td>Administra usuarios y permisos.</td><td>Revisa que los permisos sean correctos.</td></tr>
+              <tr><td>Mantiene los sistemas funcionando.</td><td>Verifica su funcionamiento y cumplimiento.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- SECCIÓN 5: CAPACITACIÓN -->
+      <article id="sec-5" class="content-card">
+        <div class="section-label">DESARROLLO PROFESIONAL</div>
+        <h2>5. Importancia de la capacitación continua de los auditores</h2>
+        <p>La tecnología y las amenazas evolucionan constantemente. Los auditores necesitan actualizar sus conocimientos para detectar problemas antes de que causen daños.</p>
+
+        <div class="grid-2">
+          <div class="highlight-box">
+            <h3>Áreas de capacitación:</h3>
+            <ol class="styled-ol">
+              <li><strong>Seguridad informática:</strong> amenazas, ataques y protección.</li>
+              <li><strong>Protección de datos:</strong> técnicas para información confidencial.</li>
+              <li><strong>Análisis de riesgos:</strong> evaluar y clasificar amenazas.</li>
+              <li><strong>Herramientas de auditoría:</strong> software de revisión.</li>
+              <li><strong>Normas y estándares:</strong> ISO/IEC 27001 y COBIT.</li>
+            </ol>
+          </div>
+
+          <div class="highlight-box">
+            <h3>Beneficios:</h3>
+            <ul class="styled-list">
+              <li>Identificación temprana de vulnerabilidades.</li>
+              <li>Mejora en análisis técnico.</li>
+              <li>Cumplimiento de normativas.</li>
+              <li>Informes de mayor calidad y efectividad.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- DIVISOR PARTE PRÁCTICA -->
+      <div class="part-divider">
+        <span>PARTE PRÁCTICA &bull; APLICACIÓN Y ESTUDIO DE CASOS</span>
+      </div>
+
+      <!-- SECCIÓN 6: LABORATORIO [IMAGEN: CENTRO DERECHA] -->
+      <article id="sec-6" class="content-card">
+        <div class="section-label">DIAGNÓSTICO DE INFRAESTRUCTURA</div>
+        <h2>6. Identificación de riesgos tecnológicos en el laboratorio de informática</h2>
+
+        <div class="media-split media-right">
+          <div class="text-block">
+            <p>
+              Durante la revisión del laboratorio de informática se identificaron situaciones de riesgo que afectan las actividades académicas. Reconocerlas permite planificar mantenimientos y mejoras.
+            </p>
+          </div>
+
+          <figure class="image-slot">
+            <img src="../Img/Auditoria4.jpg" alt="Laboratorio de informática" />
+          </figure>
+        </div>
+
+        <div class="grid-3">
+          <div class="pillar-card">
+            <span class="pillar-tag">HALLAZGO 01</span>
+            <h3>Sistemas operativos desactualizados</h3>
+            <p>Versiones antiguas sin parches de seguridad, facilitando accesos no autorizados e incompatibilidades.</p>
+          </div>
+
+          <div class="pillar-card">
+            <span class="pillar-tag">HALLAZGO 02</span>
+            <h3>Procesos lentos y bajo rendimiento</h3>
+            <p>Falta de mantenimiento, poca memoria RAM o programas innecesarios en segundo plano.</p>
+          </div>
+
+          <div class="pillar-card">
+            <span class="pillar-tag">HALLAZGO 03</span>
+            <h3>Falta de sistemas Microsoft Office</h3>
+            <p>Ausencia de herramientas ofimáticas esenciales para crear y editar documentos académicos.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SECCIÓN 7: CONTROLES DE SEGURIDAD -->
+      <article id="sec-7" class="content-card">
+        <div class="section-label">PLAN DE MITIGACIÓN</div>
+        <h2>7. Controles de seguridad y riesgos que ayudan a prevenir</h2>
+        <p>Medidas implementadas para reducir riesgos y garantizar el funcionamiento de los equipos:</p>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Control de seguridad</th>
+                <th>Riesgo que ayuda a prevenir</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Actualización periódica del sistema operativo.</strong></td>
+                <td>Evita vulnerabilidades de seguridad y reduce riesgos de ataques.</td>
+              </tr>
+              <tr>
+                <td><strong>Mantenimiento preventivo de computadoras.</strong></td>
+                <td>Reduce procesos lentos, sobrecalentamiento y bajo rendimiento.</td>
+              </tr>
+              <tr>
+                <td><strong>Instalación de Microsoft Office.</strong></td>
+                <td>Evita dificultades para abrir y editar documentos académicos.</td>
+              </tr>
+              <tr>
+                <td><strong>Instalación y actualización de antivirus.</strong></td>
+                <td>Previene infecciones por malware y robo de información.</td>
+              </tr>
+              <tr>
+                <td><strong>Implementación de copias de seguridad.</strong></td>
+                <td>Reduce riesgo de pérdida de documentos ante fallas.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- SECCIÓN 8: CASO BANGLADESH [IMAGEN: ABAJO IZQUIERDA] -->
+      <article id="sec-8" class="content-card">
+        <div class="section-label">ESTUDIO DE CASO INTERNACIONAL</div>
+        <h2>8. Investigación de un caso real de fraude informático</h2>
+        <h3 class="case-title">Caso: Robo informático al Banco Central de Bangladesh (2016)</h3>
+
+        <div class="media-split media-left">
+          <figure class="image-slot">
+            <img src="../Img/Auditoria5.jpg" alt="Caso Banco Central de Bangladesh" />
+            <figcaption>Zona Imagen 5: Abajo Izquierda</figcaption>
+          </figure>
+
+          <div class="text-block">
+            <p>
+              Ciberdelincuentes utilizaron credenciales comprometidas para enviar órdenes de transferencias fraudulentas por la red SWIFT, logrando sustraer aproximadamente 101 millones de dólares. El ataque aprovechó deficiencias en la supervisión de operaciones y seguridad de red.
+            </p>
+          </div>
+        </div>
+
+        <div class="highlight-box">
+          <h3>¿Cómo pudo una auditoría haber ayudado?</h3>
+          <ol class="styled-ol">
+            <li><strong>Revisión de red:</strong> firewalls y segmentación.</li>
+            <li><strong>Control de acceso:</strong> autenticación multifactor y contraseñas seguras.</li>
+            <li><strong>Supervisión de transacciones:</strong> detección de movimientos inusuales.</li>
+            <li><strong>Revisión de registros:</strong> protección de logs y alertas.</li>
+            <li><strong>Evaluación de vulnerabilidades:</strong> corrección de fallas a tiempo.</li>
+          </ol>
+        </div>
+      </article>
+
+      <!-- SECCIÓN 9: POLÍTICA DE CONTRASEÑAS [IMAGEN: ABAJO DERECHA] -->
+      <article id="sec-9" class="content-card">
+        <div class="section-label">NORMATIVA INTERNA</div>
+        <h2>9. Propuesta de política de contraseñas para una organización</h2>
+        <div class="policy-banner">
+          <strong>Nombre de la política:</strong> Política de creación, administración y protección de contraseñas.
+        </div>
+
+        <div class="media-split media-right">
+          <div class="text-block">
+            <h3>Objetivo y Alcance</h3>
+            <p>Establecer normas para la creación y protección de credenciales, evitando accesos no autorizados y protegiendo la confidencialidad de la información institucional.</p>
+          </div>
+
+          <figure class="image-slot">
+            <img src="../Img/Auditoria6.jpg" alt="Política de contraseñas" />
+          </figure>
+        </div>
+
+        <h3>Normas de seguridad principales</h3>
+        <ol class="styled-ol rules-grid">
+          <li><strong>Longitud mínima:</strong> al menos 12 caracteres.</li>
+          <li><strong>Combinación:</strong> mayúsculas, minúsculas, números y símbolos.</li>
+          <li><strong>No compartir:</strong> credenciales estrictamente personales.</li>
+          <li><strong>Evitar datos personales:</strong> sin fechas de nacimiento o nombres.</li>
+          <li><strong>Autenticación multifactor:</strong> doble factor de verificación.</li>
+          <li><strong>Cambio inmediato:</strong> ante sospecha de vulneración.</li>
+          <li><strong>Protección contra intentos:</strong> bloqueo temporal tras fallos.</li>
+          <li><strong>Contraseñas únicas:</strong> no reutilizar en servicios externos.</li>
+          <li><strong>Almacenamiento seguro:</strong> usar gestores de contraseñas.</li>
+          <li><strong>Baja de accesos:</strong> retirar permisos al finalizar relación laboral.</li>
+        </ol>
+      </article>
+
+      <!-- CONCLUSIÓN GENERAL -->
+      <article class="content-card conclusion-card">
+        <div class="section-label">SÍNTESIS EJECUTIVA</div>
+        <h2>Conclusión general</h2>
+        <p>
+          La auditoría de sistemas es fundamental para garantizar la seguridad, eficiencia y confiabilidad de los recursos tecnológicos. Protege tanto los equipos como los procedimientos y las personas, previniendo incidentes y construyendo un entorno más seguro.
+        </p>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="container">
+      <p>Portal de Tareas &bull; Confeccionado por Juan Donado 8-1030-1611</p>
+    </div>
+  </footer>
+<script src="../Js/menu-proyectos.js"></script>
+</body>
+</html>
