@@ -20,12 +20,12 @@ document.addEventListener("DOMContentLoaded", () => {
   // Redirigir al hacer clic en el Proyecto 01 hacia la carpeta Pages
   if (cardProyecto1) {
     cardProyecto1.addEventListener("click", () => {
-      window.location.href = "Pages/auditoria.html";
+      window.location.href = "Pages/Auditoria.html";
     });
     cardProyecto1.addEventListener("keydown", (event) => {
       if (event.key === "Enter" || event.key === " ") {
         event.preventDefault();
-        window.location.href = "Pages/auditoria.html";
+        window.location.href = "Pages/Auditoria.html";
       }
     });
   }
