@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Lista de vistas / proyectos disponibles
   const itemsMenu = [
     { label: "Lobby Principal", href: rutaLobby },
-    { label: "Proyecto 01: Auditoría de Sistemas", href: `${carpetaPaginas}auditoria.html` },
+    { label: "Proyecto 01: Auditoría de Sistemas", href: `${carpetaPaginas}Auditoria.html` },
     { label: "Proyecto 02: Evaluación de Controles", href: `${carpetaPaginas}Controles.html` },
     { label: "Proyecto 03: Seguridad Física y Personal", href: `${carpetaPaginas}Fisica.html` },
     { label: "Proyecto 04: Datos y Software", href: `${carpetaPaginas}Soft.html` },
